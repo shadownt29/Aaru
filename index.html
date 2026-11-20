@@ -1,48 +1,51 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Aaru</title>
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Aaru</title>
+	<link rel="icon" href="favicon.svg" type="image/svg+xml">
+	<link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-  <header class="top">
-    <h1>Aaru</h1>
-    <input type="search" id="search" placeholder="Search your links" aria-label="Search links">
-    <button type="button" id="export">Export links.json</button>
-  </header>
+	<header class="top">
+		<h1>Aaru</h1>
+		<input type="search" id="search" placeholder="Search your links" aria-label="Search links">
+		<button type="button" id="export">Export links.json</button>
+	</header>
 
-  <div class="layout">
+	<div class="layout">
 
-    <aside class="side">
-      <h2>Categories</h2>
-      <ul id="category-list"></ul>
-    </aside>
+		<aside class="side">
+			<h2>Categories</h2>
+			<ul id="category-list"></ul>
+		</aside>
 
-    <main class="main">
+		<main class="main">
 
-      <details class="add">
-        <summary>Save a link</summary>
-        <form id="add-form">
-          <input type="text" id="title" placeholder="Name" required>
-          <input type="text" id="url" placeholder="Link" required>
-          <input type="text" id="category" list="category-options" placeholder="Category" required>
-          <datalist id="category-options"></datalist>
-          <button type="submit">Save</button>
-        </form>
-      </details>
+			<details class="add">
+				<summary>Save a link</summary>
+				<form id="add-form">
+					<input type="text" id="title" placeholder="Name" required>
+					<input type="text" id="url" placeholder="Link" required>
+					<input type="text" id="category" list="category-options" placeholder="Category" required>
+					<datalist id="category-options"></datalist>
+					<button type="submit">Save</button>
+				</form>
+			</details>
 
-      <p id="count" class="count"></p>
-      <p id="empty" class="empty" hidden>Nothing found.</p>
-      <ul id="link-list" class="link-list"></ul>
+			<p id="count" class="count"></p>
+			<p id="empty" class="empty" hidden>Nothing found.</p>
+			<ul id="link-list" class="link-list"></ul>
 
-    </main>
+		</main>
 
-  </div>
+	</div>
 
-  <script src="script.js"></script>
+	<script src="script.js"></script>
 </body>
+
 </html>

@@ -933,5 +933,240 @@
     "title": "cobalt",
     "url": "https://cobalt.tools",
     "category": "Downloaders"
+  },
+  {
+    "title": "Torrent X",
+    "url": "https://1337x.to",
+    "category": "Torrents and software"
+  },
+  {
+    "title": "Torrent Xx",
+    "url": "https://1337xx.to",
+    "category": "Torrents and software"
+  },
+  {
+    "title": "GetIntoPC",
+    "url": "https://getintopc.com",
+    "category": "Torrents and software"
+  },
+  {
+    "title": "Haxnode",
+    "url": "https://haxnode.net",
+    "category": "Torrents and software"
+  },
+  {
+    "title": "Softlay",
+    "url": "https://softlay.com",
+    "category": "Torrents and software"
+  },
+  {
+    "title": "igg-games",
+    "url": "https://igg-games.com",
+    "category": "PC games"
+  },
+  {
+    "title": "RepackGames",
+    "url": "https://repack-games.com",
+    "category": "PC games"
+  },
+  {
+    "title": "HisGames",
+    "url": "https://hisgames.org",
+    "category": "PC games"
+  },
+  {
+    "title": "Skidrow & Reloaded",
+    "url": "https://skidrowreloaded.com",
+    "category": "PC games"
+  },
+  {
+    "title": "SteamUnlocked",
+    "url": "https://steamunlocked.net",
+    "category": "PC games"
+  },
+  {
+    "title": "SteamUnlocked",
+    "url": "https://steamunlocked.net",
+    "category": "PC games"
+  },
+  {
+    "title": "Oceans of Games",
+    "url": "https://oceansofgamess.com",
+    "category": "PC games"
+  },
+  {
+    "title": "AnkerGames",
+    "url": "https://ankergames.net",
+    "category": "PC games"
+  },
+  {
+    "title": "Steamrip",
+    "url": "https://steamrip.com",
+    "category": "PC games"
+  },
+  {
+    "title": "HollyMovieHD",
+    "url": "https://hollymoviehd.cc",
+    "category": "Movies, TV and anime"
+  },
+  {
+    "title": "Showbox Movies",
+    "url": "https://showboxmovies.net",
+    "category": "Movies, TV and anime"
+  },
+  {
+    "title": "MoviesJoy",
+    "url": "https://moviesjoy.to",
+    "category": "Movies, TV and anime"
+  },
+  {
+    "title": "SolarMovie",
+    "url": "https://solarmovie.cr",
+    "category": "Movies, TV and anime"
+  },
+  {
+    "title": "HDToday",
+    "url": "https://hdtoday.tv",
+    "category": "Movies, TV and anime"
+  },
+  {
+    "title": "CineHD",
+    "url": "https://cinehd.vc",
+    "category": "Movies, TV and anime"
+  },
+  {
+    "title": "CineHD (CC)",
+    "url": "https://cinehd.cc",
+    "category": "Movies, TV and anime"
+  },
+  {
+    "title": "CineHD (XYZ)",
+    "url": "https://cinehd.xyz",
+    "category": "Movies, TV and anime"
+  },
+  {
+    "title": "Vidbox",
+    "url": "https://vidbox.vc",
+    "category": "Movies, TV and anime"
+  },
+  {
+    "title": "Rivestream",
+    "url": "https://rivestream.org",
+    "category": "Movies, TV and anime"
+  },
+  {
+    "title": "Filmpire",
+    "url": "https://filmpire.sc",
+    "category": "Movies, TV and anime"
+  },
+  {
+    "title": "9anime",
+    "url": "https://9animetv.to",
+    "category": "Movies, TV and anime"
+  },
+  {
+    "title": "Zoro",
+    "url": "https://zoro.to",
+    "category": "Movies, TV and anime"
+  },
+  {
+    "title": "AnimeSuge",
+    "url": "https://animesuge.cz",
+    "category": "Movies, TV and anime"
+  },
+  {
+    "title": "YIFY Subtitles",
+    "url": "https://yifysubtitles.ch",
+    "category": "Movies, TV and anime"
+  },
+  {
+    "title": "Kolab Khmer",
+    "url": "https://kolabkhmer.com",
+    "category": "Khmer streaming"
+  },
+  {
+    "title": "KhmerMov",
+    "url": "https://khmermov.com",
+    "category": "Khmer streaming"
+  },
+  {
+    "title": "KhFullHD",
+    "url": "https://khfullhd.net",
+    "category": "Khmer streaming"
+  },
+  {
+    "title": "KhFlix",
+    "url": "https://khflix.com",
+    "category": "Khmer streaming"
+  },
+  {
+    "title": "Video4Khmer",
+    "url": "https://video4khmer38.com",
+    "category": "Khmer streaming"
+  },
+  {
+    "title": "AsiaDrama",
+    "url": "https://asiadrama.net",
+    "category": "Khmer streaming"
+  },
+  {
+    "title": "AnimeKH",
+    "url": "https://animekh.com",
+    "category": "Khmer streaming"
+  },
+  {
+    "title": "Z-Library",
+    "url": "https://z-library.cc",
+    "category": "Books and papers"
+  },
+  {
+    "title": "Library Genesis (AC)",
+    "url": "https://libgen.ac",
+    "category": "Books and papers"
+  },
+  {
+    "title": "Library Genesis (Plus)",
+    "url": "https://libgen.plus",
+    "category": "Books and papers"
+  },
+  {
+    "title": "Anna's Archive (ORG)",
+    "url": "https://annas-archive.org",
+    "category": "Books and papers"
+  },
+  {
+    "title": "Anna's Archive (GL)",
+    "url": "https://annas-archive.gl",
+    "category": "Books and papers"
+  },
+  {
+    "title": "Sci-Hub",
+    "url": "https://sci-hub.se",
+    "category": "Books and papers"
+  },
+  {
+    "title": "PDF Drive",
+    "url": "https://pdfdrive.com",
+    "category": "Books and papers"
+  },
+  {
+    "title": "OceanofPDF",
+    "url": "https://oceanofpdf.com",
+    "category": "Books and papers"
+  },
+  {
+    "title": "Rave Book Search",
+    "url": "https://ravebooksearch.com",
+    "category": "Books and papers"
+  },
+  {
+    "title": "Shadow Libraries",
+    "url": "https://github.io",
+    "category": "Books and papers"
+  },
+  {
+    "title": "Memory of the World",
+    "url": "https://memoryoftheworld.org",
+    "category": "Books and papers"
   }
 ]

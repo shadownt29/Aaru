@@ -45,7 +45,8 @@ function makeIcon(link) {
   icon.className = "icon";
   icon.alt = "";
   icon.loading = "lazy";
-  icon.src = "https://www.google.com/s2/favicons?sz=64&domain=" + getHost(link.url);
+  icon.src =
+    "https://www.google.com/s2/favicons?sz=64&domain=" + getHost(link.url);
 
   function useFallback() {
     icon.replaceWith(makeFallback(link.title));
@@ -116,12 +117,16 @@ function showLinks() {
   linkList.innerHTML = "";
 
   const shown = allLinks().filter(function (link) {
-    const rightCategory = currentCategory === "All" || link.category === currentCategory;
-    const matchesSearch = link.title.toLowerCase().includes(search) || link.url.toLowerCase().includes(search);
+    const rightCategory =
+      currentCategory === "All" || link.category === currentCategory;
+    const matchesSearch =
+      link.title.toLowerCase().includes(search) ||
+      link.url.toLowerCase().includes(search);
     return rightCategory && matchesSearch;
   });
 
-  countText.textContent = shown.length + (shown.length === 1 ? " link" : " links");
+  countText.textContent =
+    shown.length + (shown.length === 1 ? " link" : " links");
   emptyMessage.hidden = shown.length > 0;
 
   shown.forEach(function (link) {
@@ -183,7 +188,7 @@ addForm.addEventListener("submit", function (event) {
   addedLinks.push({
     title: document.getElementById("title").value.trim(),
     url: url,
-    category: document.getElementById("category").value.trim()
+    category: document.getElementById("category").value.trim(),
   });
 
   saveAddedLinks();
@@ -212,7 +217,8 @@ fetch("links.json")
     fileLinks = data;
   })
   .catch(function () {
-    emptyMessage.textContent = "Could not load links.json. Run the site with a local server.";
+    emptyMessage.textContent =
+      "Could not load links.json. Run the site with a local server.";
   })
   .finally(function () {
     showCategories();
