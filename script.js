@@ -23,7 +23,7 @@ function loadAddedLinks() {
 
 function saveAddedLinks() {
   localStorage.setItem(storageKey, JSON.stringify(addedLinks));
-}
+} 
 
 function allLinks() {
   return fileLinks.concat(addedLinks);
