@@ -2,50 +2,65 @@
 <html lang="en">
 
 <head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Aaru</title>
-	<link rel="icon" href="favicon.svg" type="image/svg+xml">
-	<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Aaru</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-	<header class="top">
-		<h1>Aaru</h1>
-		<input type="search" id="search" placeholder="Search your links" aria-label="Search links" autocomplete="off">
-		<button type="button" id="export">Export links.json</button>
-	</header>
+    <!-- Top bar: name, search, buttons -->
+    <header class="top">
+        <a class="brand" href="./">Aaru</a>
 
-	<div class="layout">
+        <label class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-4-4" /></svg>
+            <input type="search" id="search" placeholder="Search links" aria-label="Search links" autocomplete="off">
+            <kbd>/</kbd>
+        </label>
 
-		<aside class="side">
-			<h2>Categories</h2>
-			<ul id="category-list"></ul>
-		</aside>
+        <button type="button" id="add-toggle" class="primary" aria-expanded="false" aria-controls="add-form">Add link</button>
+        <button type="button" id="export" class="quiet" title="Download every link as links.json">Export</button>
+    </header>
 
-		<main class="main">
+    <!-- Add link form (hidden until "Add link" is clicked) -->
+    <form id="add-form" class="add" hidden>
+        <label>Name <input type="text" id="title" required></label>
+        <label>Link <input type="text" id="url" placeholder="example.com" required></label>
+        <label>Category <input type="text" id="category" list="category-options" required></label>
+        <datalist id="category-options"></datalist>
+        <button type="submit" class="primary">Save</button>
+    </form>
 
-			<details class="add">
-				<summary>Add a link</summary>
-				<form id="add-form">
-					<input type="text" id="title" placeholder="Name" required>
-					<input type="text" id="url" placeholder="Link" required>
-					<input type="text" id="category" list="category-options" placeholder="Category" required>
-					<datalist id="category-options"></datalist>
-					<button type="submit">Save</button>
-				</form>
-			</details>
+    <div class="layout">
 
-			<p id="count" class="count"></p>
-			<p id="empty" class="empty" hidden>Nothing found.</p>
-			<ul id="link-list" class="link-list"></ul>
+        <!-- Category list (filled by script.js) -->
+        <nav class="side" aria-label="Categories">
+            <div id="category-list"></div>
+        </nav>
 
-		</main>
+        <main class="main">
+            <!-- Category dropdown, only on phones -->
+            <select id="category-select" aria-label="Category"></select>
 
-	</div>
+            <div class="heading">
+                <h1 id="view-title">All links</h1>
+                <p id="count"></p>
+            </div>
 
-	<script src="script.js"></script>
+            <p id="empty" class="empty" hidden>Nothing matches that search.</p>
+            <!-- Links go here (filled by script.js) -->
+            <div id="results"></div>
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
 </body>
 
 </html>

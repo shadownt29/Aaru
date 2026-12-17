@@ -1,226 +1,340 @@
-const storageKey = "aaru-added-links";
+// ===== Settings =====
 
-let fileLinks = [];
-let addedLinks = loadAddedLinks();
+// Links you add on the site are saved in the browser under this name
+const STORAGE_KEY = "aaru-added-links";
+
+// Sidebar groups. A category not listed here goes under "Other".
+const GROUPS = {
+    "AI & Study": ["AI Tools", "AI Humanizers", "Study Tools"],
+    "Learn": ["Coding & Learning", "Math & Science", "Language & Writing", "Research", "Khmer"],
+    "Create": ["Design", "Fonts", "Images & Wallpapers"],
+    "Build": ["Developer Tools", "Github Repos"],
+    "Tools": ["Utilities", "Downloaders", "Everyday"],
+    "Read": ["Reading", "Books and papers"],
+    "Watch & Listen": ["Movies & Video", "Movies, TV and anime", "Khmer streaming", "Music & Audio"],
+    "Play": ["Games", "Genshin Impact", "Game Mods & Servers", "PC games", "Torrents and software"],
+};
+
+
+// ===== State =====
+
+let fileLinks = [];               // links from links.json
+let addedLinks = loadAddedLinks(); // links added on the site
 let currentCategory = "All";
 
-const categoryList = document.getElementById("category-list");
+
+// ===== Page elements =====
+
+const sidebar = document.getElementById("category-list");
+const categorySelect = document.getElementById("category-select");
 const categoryOptions = document.getElementById("category-options");
-const linkList = document.getElementById("link-list");
+const results = document.getElementById("results");
+const viewTitle = document.getElementById("view-title");
 const countText = document.getElementById("count");
 const emptyMessage = document.getElementById("empty");
 const searchBox = document.getElementById("search");
 const addForm = document.getElementById("add-form");
+const addButton = document.getElementById("add-toggle");
 const exportButton = document.getElementById("export");
 
+
+// ===== Data helpers =====
+
 function loadAddedLinks() {
-  const saved = localStorage.getItem(storageKey);
-  if (saved) {
-    return JSON.parse(saved);
-  }
-  return [];
+    try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
+    } catch {
+        return []; // saved data was broken, start empty
+    }
 }
 
 function saveAddedLinks() {
-  localStorage.setItem(storageKey, JSON.stringify(addedLinks));
-} 
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(addedLinks));
+}
 
 function allLinks() {
-  return fileLinks.concat(addedLinks);
+    return fileLinks.concat(addedLinks);
 }
 
-function getHost(url) {
-  return new URL(url).hostname.replace("www.", "");
-}
-
-function makeFallback(title) {
-  const tile = document.createElement("span");
-  tile.className = "icon-fallback";
-  tile.textContent = title.charAt(0).toUpperCase();
-  return tile;
-}
-
-function makeIcon(link) {
-  const icon = document.createElement("img");
-  icon.className = "icon";
-  icon.alt = "";
-  icon.loading = "lazy";
-  icon.src =
-    "https://www.google.com/s2/favicons?sz=64&domain=" + getHost(link.url);
-
-  function useFallback() {
-    icon.replaceWith(makeFallback(link.title));
-  }
-
-  icon.addEventListener("error", useFallback);
-  icon.addEventListener("load", function () {
-    if (icon.naturalWidth < 32) {
-      useFallback();
+// "https://www.github.com/x" -> "github.com"
+function getDomain(url) {
+    try {
+        return new URL(url).hostname.replace("www.", "");
+    } catch {
+        return url;
     }
-  });
-
-  return icon;
 }
 
-function getCategories() {
-  const names = allLinks().map(function (link) {
-    return link.category;
-  });
-  return [...new Set(names)].sort();
+// How many links are in a category ("All" counts everything)
+function countLinks(category) {
+    if (category === "All") return allLinks().length;
+    return allLinks().filter(link => link.category === category).length;
 }
 
-function countIn(category) {
-  if (category === "All") {
-    return allLinks().length;
-  }
-  return allLinks().filter(function (link) {
-    return link.category === category;
-  }).length;
+// Groups that have links, like [{ name: "Learn", categories: [...] }]
+function getGroups() {
+    const used = new Set(allLinks().map(link => link.category));
+    const listed = Object.values(GROUPS).flat();
+    const result = [];
+
+    for (const name in GROUPS) {
+        const categories = GROUPS[name].filter(cat => used.has(cat));
+        if (categories.length > 0) result.push({ name, categories });
+    }
+
+    const other = [...used].filter(cat => !listed.includes(cat)).sort();
+    if (other.length > 0) result.push({ name: "Other", categories: other });
+
+    return result;
 }
 
-function showCategories() {
-  categoryList.innerHTML = "";
-  categoryOptions.innerHTML = "";
 
-  ["All"].concat(getCategories()).forEach(function (name) {
-    const item = document.createElement("li");
+// ===== Sidebar =====
+
+function openCategory(category) {
+    currentCategory = category;
+    searchBox.value = "";
+    showSidebar();
+    showLinks();
+    window.scrollTo(0, 0);
+}
+
+function makeSidebarButton(category) {
     const button = document.createElement("button");
-    const label = document.createElement("div");
-    const count = document.createElement("span");
+    button.type = "button";
+    button.innerHTML = `<span></span><span class="num">${countLinks(category)}</span>`;
+    button.firstChild.textContent = category === "All" ? "All links" : category;
 
-    label.textContent = name;
-    count.textContent = countIn(name);
-    button.appendChild(label);
-    button.appendChild(count);
+    if (category === currentCategory) button.setAttribute("aria-current", "true");
+    button.addEventListener("click", () => openCategory(category));
+    return button;
+}
 
-    if (name === currentCategory) {
-      button.className = "active";
+function showSidebar() {
+    sidebar.innerHTML = "";
+    categorySelect.innerHTML = "";
+    categoryOptions.innerHTML = "";
+
+    // "All links" at the top
+    sidebar.append(makeSidebarButton("All"));
+    categorySelect.add(new Option(`All links (${countLinks("All")})`, "All"));
+
+    for (const group of getGroups()) {
+        // Desktop sidebar
+        const heading = document.createElement("h2");
+        heading.textContent = group.name;
+        sidebar.append(heading);
+
+        // Phone dropdown
+        const optgroup = document.createElement("optgroup");
+        optgroup.label = group.name;
+
+        for (const category of group.categories) {
+            sidebar.append(makeSidebarButton(category));
+            optgroup.append(new Option(`${category} (${countLinks(category)})`, category));
+            categoryOptions.append(new Option(category)); // suggestions in the Add form
+        }
+        categorySelect.append(optgroup);
     }
-    button.addEventListener("click", function () {
-      currentCategory = name;
-      showCategories();
-      showLinks();
+
+    categorySelect.value = currentCategory;
+}
+
+
+// ===== Link list =====
+
+// Icon: try Google, then the site's own favicon, else keep the letter
+function makeIcon(link) {
+    const box = document.createElement("span");
+    box.className = "icon";
+    box.textContent = link.title.charAt(0).toUpperCase();
+
+    const domain = getDomain(link.url);
+    const sources = [
+        `https://www.google.com/s2/favicons?sz=64&domain=${domain}`,
+        `https://${domain}/favicon.ico`,
+    ];
+
+    const img = document.createElement("img");
+    img.alt = "";
+    img.loading = "lazy";
+
+    function tryNext() {
+        const next = sources.shift();
+        if (next) img.src = next; // no sources left = letter stays
+    }
+
+    img.addEventListener("load", () => {
+        // Google sends a tiny 16px globe when it has no icon
+        if (img.naturalWidth < 32 && img.src.includes("google.com")) tryNext();
+        else box.replaceChildren(img);
     });
-    item.appendChild(button);
-    categoryList.appendChild(item);
+    img.addEventListener("error", tryNext);
 
-    if (name !== "All") {
-      const option = document.createElement("option");
-      option.value = name;
-      categoryOptions.appendChild(option);
+    tryNext();
+    return box;
+}
+
+function makeLinkRow(link) {
+    const item = document.createElement("li");
+
+    const a = document.createElement("a");
+    a.className = "link";
+    a.href = link.url;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    a.innerHTML = `<span class="link-text"><span class="name"></span><span class="host"></span></span>`;
+    a.querySelector(".name").textContent = link.title;
+    a.querySelector(".host").textContent = getDomain(link.url);
+    a.prepend(makeIcon(link));
+    item.append(a);
+
+    // Only links added on the site can be deleted
+    if (addedLinks.includes(link)) {
+        const del = document.createElement("button");
+        del.type = "button";
+        del.className = "delete";
+        del.textContent = "Delete";
+        del.addEventListener("click", () => {
+            addedLinks = addedLinks.filter(other => other !== link);
+            saveAddedLinks();
+            if (countLinks(currentCategory) === 0) currentCategory = "All";
+            showSidebar();
+            showLinks();
+        });
+        item.append(del);
     }
-  });
+
+    return item;
+}
+
+// One block: category title + its links
+function makeSection(category, links, showTitle) {
+    const section = document.createElement("section");
+
+    if (showTitle) {
+        const h2 = document.createElement("h2");
+        h2.innerHTML = `<button type="button"></button><span class="num">${links.length}</span>`;
+        h2.firstChild.textContent = category;
+        h2.firstChild.addEventListener("click", () => openCategory(category));
+        section.append(h2);
+    }
+
+    const list = document.createElement("ul");
+    list.className = "links";
+    for (const link of links) list.append(makeLinkRow(link));
+    section.append(list);
+
+    return section;
 }
 
 function showLinks() {
-  const search = searchBox.value.toLowerCase();
-  linkList.innerHTML = "";
+    const search = searchBox.value.trim().toLowerCase();
+    results.innerHTML = "";
 
-  const shown = allLinks().filter(function (link) {
-    const rightCategory =
-      currentCategory === "All" || link.category === currentCategory;
-    const matchesSearch =
-      link.title.toLowerCase().includes(search) ||
-      link.url.toLowerCase().includes(search);
-    return rightCategory && matchesSearch;
-  });
-
-  countText.textContent =
-    shown.length + (shown.length === 1 ? " link" : " links");
-  emptyMessage.hidden = shown.length > 0;
-
-  shown.forEach(function (link) {
-    const item = document.createElement("li");
-    item.className = "link-item";
-
-    const text = document.createElement("div");
-    text.className = "link-text";
-    const anchor = document.createElement("a");
-    anchor.href = link.url;
-    anchor.textContent = link.title;
-    anchor.target = "_blank";
-    anchor.rel = "noopener";
-    const host = document.createElement("small");
-    host.textContent = getHost(link.url);
-    text.appendChild(anchor);
-    text.appendChild(host);
-
-    item.appendChild(makeIcon(link));
-    item.appendChild(text);
-
-    if (addedLinks.includes(link)) {
-      const removeButton = document.createElement("button");
-      removeButton.className = "delete";
-      removeButton.textContent = "Delete";
-      removeButton.addEventListener("click", function () {
-        addedLinks = addedLinks.filter(function (other) {
-          return other !== link;
-        });
-        saveAddedLinks();
-        if (!getCategories().includes(currentCategory)) {
-          currentCategory = "All";
+    // Search looks through every category
+    const shown = allLinks().filter(link => {
+        if (search) {
+            const text = `${link.title} ${link.url} ${link.category}`.toLowerCase();
+            return text.includes(search);
         }
-        showCategories();
-        showLinks();
-      });
-      item.appendChild(removeButton);
-    }
+        return currentCategory === "All" || link.category === currentCategory;
+    });
 
-    linkList.appendChild(item);
-  });
+    // Title and count
+    if (search) viewTitle.textContent = `Results for “${searchBox.value.trim()}”`;
+    else if (currentCategory === "All") viewTitle.textContent = "All links";
+    else viewTitle.textContent = currentCategory;
+
+    countText.textContent = shown.length + (shown.length === 1 ? " link" : " links");
+    emptyMessage.hidden = shown.length > 0;
+
+    // Draw links in sidebar order, grouped by category
+    const showTitles = search !== "" || currentCategory === "All";
+    for (const group of getGroups()) {
+        for (const category of group.categories) {
+            const links = shown.filter(link => link.category === category);
+            if (links.length > 0) results.append(makeSection(category, links, showTitles));
+        }
+    }
 }
 
-addForm.addEventListener("submit", function (event) {
-  event.preventDefault();
 
-  let url = document.getElementById("url").value.trim();
-  if (!url.startsWith("http")) {
-    url = "https://" + url;
-  }
+// ===== Buttons and forms =====
 
-  try {
-    new URL(url);
-  } catch (error) {
-    alert("That link doesn't look right.");
-    return;
-  }
-
-  addedLinks.push({
-    title: document.getElementById("title").value.trim(),
-    url: url,
-    category: document.getElementById("category").value.trim(),
-  });
-
-  saveAddedLinks();
-  addForm.reset();
-  showCategories();
-  showLinks();
+// "Add link" opens and closes the form
+addButton.addEventListener("click", () => {
+    addForm.hidden = !addForm.hidden;
+    addButton.setAttribute("aria-expanded", !addForm.hidden);
+    if (!addForm.hidden) document.getElementById("title").focus();
 });
 
-exportButton.addEventListener("click", function () {
-  const text = JSON.stringify(allLinks(), null, 2);
-  const file = new Blob([text], { type: "application/json" });
-  const download = document.createElement("a");
-  download.href = URL.createObjectURL(file);
-  download.download = "links.json";
-  download.click();
-  URL.revokeObjectURL(download.href);
+addForm.addEventListener("submit", event => {
+    event.preventDefault(); // stop page reload
+
+    let url = document.getElementById("url").value.trim();
+    if (!url.startsWith("http://") && !url.startsWith("https://")) url = "https://" + url;
+
+    try {
+        new URL(url);
+    } catch {
+        alert("That link doesn't look right. Try something like example.com.");
+        return;
+    }
+
+    const category = document.getElementById("category").value.trim();
+    addedLinks.push({
+        title: document.getElementById("title").value.trim(),
+        url: url,
+        category: category,
+    });
+    saveAddedLinks();
+
+    addForm.reset();
+    addForm.hidden = true;
+    addButton.setAttribute("aria-expanded", "false");
+    openCategory(category);
 });
 
+// Download all links (file + added) as a new links.json
+exportButton.addEventListener("click", () => {
+    const text = JSON.stringify(allLinks(), null, 4);
+    const file = new Blob([text], { type: "application/json" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(file);
+    a.download = "links.json";
+    a.click();
+    URL.revokeObjectURL(a.href);
+});
+
+categorySelect.addEventListener("change", () => openCategory(categorySelect.value));
 searchBox.addEventListener("input", showLinks);
 
+// Keyboard: "/" goes to search, Esc clears it
+document.addEventListener("keydown", event => {
+    const typing = ["INPUT", "SELECT", "TEXTAREA"].includes(document.activeElement.tagName);
+
+    if (event.key === "/" && !typing) {
+        event.preventDefault();
+        searchBox.focus();
+    }
+    if (event.key === "Escape" && document.activeElement === searchBox) {
+        searchBox.value = "";
+        showLinks();
+    }
+});
+
+
+// ===== Start =====
+
 fetch("links.json")
-  .then(function (response) {
-    return response.json();
-  })
-  .then(function (data) {
-    fileLinks = data;
-  })
-  .catch(function () {
-    emptyMessage.textContent =
-      "Could not load links.json. Run the site with a local server.";
-  })
-  .finally(function () {
-    showCategories();
-    showLinks();
-  });
+    .then(response => response.json())
+    .then(data => { fileLinks = data; })
+    .catch(() => {
+        emptyMessage.textContent =
+            "Could not load links.json. Open the site with Live Server or on Vercel.";
+    })
+    .finally(() => {
+        showSidebar();
+        showLinks();
+    });
