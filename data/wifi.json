@@ -1,0 +1,26 @@
+[
+    {
+        "place": "Example Café",
+        "area": "BKK1, Phnom Penh",
+        "network": "ExampleCafe_WiFi",
+        "password": "change-me-123",
+        "note": "Password is on the counter. Ask staff if it changed.",
+        "checked": "2026-12"
+    },
+    {
+        "place": "Example Mall",
+        "area": "Toul Kork, Phnom Penh",
+        "network": "ExampleMall_Free",
+        "password": "",
+        "note": "Open network, no password. Login page asks for a phone number.",
+        "checked": "2026-12"
+    },
+    {
+        "place": "Example Bookstore",
+        "area": "Daun Penh, Phnom Penh",
+        "network": "Example_Books",
+        "password": "readmore2026",
+        "note": "Second floor has the best signal.",
+        "checked": "2026-12"
+    }
+]

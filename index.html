@@ -6,6 +6,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Aaru</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+    <!-- Pick light or dark before the page shows, so it doesn't flash -->
+    <script>
+        document.documentElement.dataset.theme =
+            localStorage.getItem("aaru-theme") ||
+            (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap">
@@ -14,18 +22,30 @@
 
 <body>
 
-    <!-- Top bar: name, search, buttons -->
+    <!-- Top bar: name, tabs, search, buttons -->
     <header class="top">
-        <a class="brand" href="./">Aaru</a>
+        <a class="brand" href="#links">Aaru</a>
+
+        <nav class="tabs" aria-label="Sections">
+            <a href="#links" data-tab="links">Links</a>
+            <a href="#wifi" data-tab="wifi">Wi-Fi</a>
+            <a href="#telegram" data-tab="telegram">Telegram</a>
+        </nav>
 
         <label class="search">
             <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-4-4" /></svg>
-            <input type="search" id="search" placeholder="Search links" aria-label="Search links" autocomplete="off">
+            <input type="search" id="search" placeholder="Search links" aria-label="Search" autocomplete="off">
             <kbd>/</kbd>
         </label>
 
-        <button type="button" id="add-toggle" class="primary" aria-expanded="false" aria-controls="add-form">Add link</button>
-        <button type="button" id="export" class="quiet" title="Download every link as links.json">Export</button>
+        <div class="actions">
+            <button type="button" id="add-toggle" class="primary links-only" aria-expanded="false" aria-controls="add-form">Add link</button>
+            <button type="button" id="export" class="quiet links-only" title="Download every link as links.json">Export</button>
+            <button type="button" id="theme" class="icon-button" aria-label="Switch light or dark mode">
+                <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg>
+                <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z" /></svg>
+            </button>
+        </div>
     </header>
 
     <!-- Add link form (hidden until "Add link" is clicked) -->
@@ -33,13 +53,16 @@
         <label>Name <input type="text" id="title" required></label>
         <label>Link <input type="text" id="url" placeholder="example.com" required></label>
         <label>Category <input type="text" id="category" list="category-options" required></label>
+        <label class="wide">Description <input type="text" id="description" placeholder="What is this site for?"></label>
         <datalist id="category-options"></datalist>
         <button type="submit" class="primary">Save</button>
     </form>
 
-    <div class="layout">
 
-        <!-- Category list (filled by script.js) -->
+    <!-- ===== Tab 1: Links ===== -->
+    <div id="tab-links" class="layout">
+
+        <!-- Category list (filled by js/links.js) -->
         <nav class="side" aria-label="Categories">
             <div id="category-list"></div>
         </nav>
@@ -54,13 +77,40 @@
             </div>
 
             <p id="empty" class="empty" hidden>Nothing matches that search.</p>
-            <!-- Links go here (filled by script.js) -->
+
+            <!-- Links go here (filled by js/links.js) -->
             <div id="results"></div>
         </main>
-
     </div>
 
-    <script src="script.js"></script>
+
+    <!-- ===== Tab 2: Wi-Fi ===== -->
+    <main id="tab-wifi" class="page" hidden>
+        <div class="heading">
+            <h1>Public Wi-Fi</h1>
+            <p id="wifi-count"></p>
+        </div>
+        <p class="hint">Edit <code>data/wifi.json</code> to add places. Only add passwords the place shows to all customers.</p>
+        <div id="wifi-list" class="cards"></div>
+    </main>
+
+
+    <!-- ===== Tab 3: Telegram ===== -->
+    <main id="tab-telegram" class="page" hidden>
+        <div class="heading">
+            <h1>Telegram groups</h1>
+            <p id="telegram-count"></p>
+        </div>
+        <p class="hint">Edit <code>data/telegram.json</code> to add groups and channels.</p>
+        <div id="telegram-list" class="cards"></div>
+    </main>
+
+
+    <!-- Order matters: main.js uses the others -->
+    <script src="js/links.js"></script>
+    <script src="js/wifi.js"></script>
+    <script src="js/telegram.js"></script>
+    <script src="js/main.js"></script>
 </body>
 
 </html>

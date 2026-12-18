@@ -1,4 +1,4 @@
-// ===== Settings =====
+// ===== Links tab =====
 
 // Links you add on the site are saved in the browser under this name
 const STORAGE_KEY = "aaru-added-links";
@@ -15,15 +15,9 @@ const GROUPS = {
     "Play": ["Games", "Genshin Impact", "Game Mods & Servers", "PC games", "Torrents and software"],
 };
 
-
-// ===== State =====
-
-let fileLinks = [];               // links from links.json
+let fileLinks = [];               // links from data/links.json
 let addedLinks = loadAddedLinks(); // links added on the site
 let currentCategory = "All";
-
-
-// ===== Page elements =====
 
 const sidebar = document.getElementById("category-list");
 const categorySelect = document.getElementById("category-select");
@@ -32,13 +26,12 @@ const results = document.getElementById("results");
 const viewTitle = document.getElementById("view-title");
 const countText = document.getElementById("count");
 const emptyMessage = document.getElementById("empty");
-const searchBox = document.getElementById("search");
 const addForm = document.getElementById("add-form");
 const addButton = document.getElementById("add-toggle");
 const exportButton = document.getElementById("export");
 
 
-// ===== Data helpers =====
+// ----- Data helpers -----
 
 function loadAddedLinks() {
     try {
@@ -89,13 +82,13 @@ function getGroups() {
 }
 
 
-// ===== Sidebar =====
+// ----- Sidebar -----
 
 function openCategory(category) {
     currentCategory = category;
     searchBox.value = "";
     showSidebar();
-    showLinks();
+    showLinks("");
     window.scrollTo(0, 0);
 }
 
@@ -141,33 +134,31 @@ function showSidebar() {
 }
 
 
-// ===== Link list =====
+// ----- One link row -----
 
-// Icon: try Google, then the site's own favicon, else keep the letter
+// Icon: try Google, then DuckDuckGo. If both fail, the letter stays.
 function makeIcon(link) {
     const box = document.createElement("span");
     box.className = "icon";
-    box.textContent = link.title.charAt(0).toUpperCase();
+    box.innerHTML = `<span class="letter"></span><img alt="" loading="lazy">`;
+    box.firstChild.textContent = link.title.charAt(0).toUpperCase();
 
+    const img = box.querySelector("img");
     const domain = getDomain(link.url);
     const sources = [
         `https://www.google.com/s2/favicons?sz=64&domain=${domain}`,
-        `https://${domain}/favicon.ico`,
+        `https://icons.duckduckgo.com/ip3/${domain}.ico`,
     ];
-
-    const img = document.createElement("img");
-    img.alt = "";
-    img.loading = "lazy";
 
     function tryNext() {
         const next = sources.shift();
-        if (next) img.src = next; // no sources left = letter stays
+        if (next) img.src = next; // nothing left = letter stays
     }
 
     img.addEventListener("load", () => {
         // Google sends a tiny 16px globe when it has no icon
         if (img.naturalWidth < 32 && img.src.includes("google.com")) tryNext();
-        else box.replaceChildren(img);
+        else box.classList.add("has-img");
     });
     img.addEventListener("error", tryNext);
 
@@ -177,7 +168,9 @@ function makeIcon(link) {
 
 function makeLinkRow(link) {
     const item = document.createElement("li");
+    item.className = "row";
 
+    // Main line: icon, name, domain
     const a = document.createElement("a");
     a.className = "link";
     a.href = link.url;
@@ -188,6 +181,29 @@ function makeLinkRow(link) {
     a.querySelector(".host").textContent = getDomain(link.url);
     a.prepend(makeIcon(link));
     item.append(a);
+
+    // Arrow button that opens the description
+    if (link.description) {
+        const more = document.createElement("button");
+        more.type = "button";
+        more.className = "more";
+        more.setAttribute("aria-expanded", "false");
+        more.setAttribute("aria-label", `About ${link.title}`);
+        more.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>`;
+
+        const desc = document.createElement("p");
+        desc.className = "desc";
+        desc.textContent = link.description;
+        desc.hidden = true;
+
+        more.addEventListener("click", () => {
+            desc.hidden = !desc.hidden;
+            more.setAttribute("aria-expanded", !desc.hidden);
+            item.classList.toggle("open", !desc.hidden);
+        });
+
+        item.append(more, desc);
+    }
 
     // Only links added on the site can be deleted
     if (addedLinks.includes(link)) {
@@ -200,7 +216,7 @@ function makeLinkRow(link) {
             saveAddedLinks();
             if (countLinks(currentCategory) === 0) currentCategory = "All";
             showSidebar();
-            showLinks();
+            showLinks("");
         });
         item.append(del);
     }
@@ -228,28 +244,30 @@ function makeSection(category, links, showTitle) {
     return section;
 }
 
-function showLinks() {
-    const search = searchBox.value.trim().toLowerCase();
+
+// ----- Draw the list -----
+
+function showLinks(search) {
     results.innerHTML = "";
 
-    // Search looks through every category
+    // Search looks through every category, descriptions too
     const shown = allLinks().filter(link => {
         if (search) {
-            const text = `${link.title} ${link.url} ${link.category}`.toLowerCase();
-            return text.includes(search);
+            const text = `${link.title} ${link.url} ${link.category} ${link.description || ""}`;
+            return text.toLowerCase().includes(search);
         }
         return currentCategory === "All" || link.category === currentCategory;
     });
 
     // Title and count
-    if (search) viewTitle.textContent = `Results for “${searchBox.value.trim()}”`;
+    if (search) viewTitle.textContent = `Results for “${search}”`;
     else if (currentCategory === "All") viewTitle.textContent = "All links";
     else viewTitle.textContent = currentCategory;
 
     countText.textContent = shown.length + (shown.length === 1 ? " link" : " links");
     emptyMessage.hidden = shown.length > 0;
 
-    // Draw links in sidebar order, grouped by category
+    // Draw in sidebar order, grouped by category
     const showTitles = search !== "" || currentCategory === "All";
     for (const group of getGroups()) {
         for (const category of group.categories) {
@@ -259,8 +277,22 @@ function showLinks() {
     }
 }
 
+function loadLinks() {
+    return fetch("data/links.json")
+        .then(response => response.json())
+        .then(data => { fileLinks = data; })
+        .catch(() => {
+            emptyMessage.textContent =
+                "Could not load data/links.json. Open the site with Live Server or on Vercel.";
+        })
+        .finally(() => {
+            showSidebar();
+            showLinks("");
+        });
+}
 
-// ===== Buttons and forms =====
+
+// ----- Buttons and form -----
 
 // "Add link" opens and closes the form
 addButton.addEventListener("click", () => {
@@ -287,6 +319,7 @@ addForm.addEventListener("submit", event => {
         title: document.getElementById("title").value.trim(),
         url: url,
         category: category,
+        description: document.getElementById("description").value.trim(),
     });
     saveAddedLinks();
 
@@ -308,33 +341,3 @@ exportButton.addEventListener("click", () => {
 });
 
 categorySelect.addEventListener("change", () => openCategory(categorySelect.value));
-searchBox.addEventListener("input", showLinks);
-
-// Keyboard: "/" goes to search, Esc clears it
-document.addEventListener("keydown", event => {
-    const typing = ["INPUT", "SELECT", "TEXTAREA"].includes(document.activeElement.tagName);
-
-    if (event.key === "/" && !typing) {
-        event.preventDefault();
-        searchBox.focus();
-    }
-    if (event.key === "Escape" && document.activeElement === searchBox) {
-        searchBox.value = "";
-        showLinks();
-    }
-});
-
-
-// ===== Start =====
-
-fetch("links.json")
-    .then(response => response.json())
-    .then(data => { fileLinks = data; })
-    .catch(() => {
-        emptyMessage.textContent =
-            "Could not load links.json. Open the site with Live Server or on Vercel.";
-    })
-    .finally(() => {
-        showSidebar();
-        showLinks();
-    });

@@ -1,0 +1,1810 @@
+[
+    {
+        "title": "ChatGPT",
+        "url": "https://chatgpt.com",
+        "category": "AI Tools",
+        "description": "OpenAI's chat assistant. Good for explaining ideas, writing drafts, coding help and quick questions. The free plan works well; paid plans add stronger models and more usage."
+    },
+    {
+        "title": "Claude",
+        "url": "https://claude.ai",
+        "category": "AI Tools",
+        "description": "Anthropic's AI assistant. Strong at long documents, careful writing and coding. You can upload PDFs and files and ask questions about them."
+    },
+    {
+        "title": "Grok",
+        "url": "https://grok.com",
+        "category": "AI Tools",
+        "description": "xAI's chatbot, linked with X (Twitter). Can search recent posts and news, and also makes images."
+    },
+    {
+        "title": "DeepSeek",
+        "url": "https://chat.deepseek.com",
+        "category": "AI Tools",
+        "description": "Free chatbot from DeepSeek. Good at math, logic and code, with a 'DeepThink' mode that shows its reasoning step by step."
+    },
+    {
+        "title": "Hugging Face",
+        "url": "https://huggingface.co",
+        "category": "AI Tools",
+        "description": "The main hub for open AI models, datasets and demos. Try models in your browser through Spaces, or download them for your own projects."
+    },
+    {
+        "title": "NotebookLM",
+        "url": "https://notebooklm.google.com",
+        "category": "AI Tools",
+        "description": "Google's study notebook. Upload PDFs, slides or links, then ask questions, make summaries, quizzes and even a podcast-style audio overview."
+    },
+    {
+        "title": "Character.AI",
+        "url": "https://character.ai",
+        "category": "AI Tools",
+        "description": "Chat with AI characters made by users, from anime and game characters to tutors and practice partners. Fun for role-play and language practice."
+    },
+    {
+        "title": "You.com",
+        "url": "https://you.com",
+        "category": "AI Tools",
+        "description": "AI search engine that answers questions with sources. Handy when you want a summary with links you can check."
+    },
+    {
+        "title": "OpenRouter",
+        "url": "https://openrouter.ai",
+        "category": "AI Tools",
+        "description": "One account and API key for hundreds of AI models (GPT, Claude, Llama and more). Useful for developers who want to compare models or pay per use."
+    },
+    {
+        "title": "Arena AI",
+        "url": "https://arena.ai",
+        "category": "AI Tools",
+        "description": "Arena (formerly LMArena / Chatbot Arena). Ask a question, two anonymous AI models answer, and you vote. Also has a public leaderboard of the best models."
+    },
+    {
+        "title": "Adobe Firefly",
+        "url": "https://firefly.adobe.com",
+        "category": "AI Tools",
+        "description": "Adobe's AI image tool. Make images from text, fill or remove parts of a photo and make text effects. Made to be safe for commercial use."
+    },
+    {
+        "title": "Microsoft Designer",
+        "url": "https://designer.microsoft.com",
+        "category": "AI Tools",
+        "description": "Microsoft's free AI design tool. Make posters, social posts and invitations from a short prompt, then edit them."
+    },
+    {
+        "title": "Bing Image Creator",
+        "url": "https://www.bing.com/images/create",
+        "category": "AI Tools",
+        "description": "Free AI image maker from Microsoft, with OpenAI image models. Type a prompt, get several images. Needs a Microsoft account."
+    },
+    {
+        "title": "Clipdrop",
+        "url": "https://clipdrop.co",
+        "category": "AI Tools",
+        "description": "Quick AI photo tools: remove background, clean up objects, relight, upscale and swap sky. Works right in the browser."
+    },
+    {
+        "title": "Remini",
+        "url": "https://app.remini.ai",
+        "category": "AI Tools",
+        "description": "AI photo enhancer. Sharpens blurry or old photos and faces. Free tries per day, more with a plan."
+    },
+    {
+        "title": "Teachable Machine",
+        "url": "https://teachablemachine.withgoogle.com",
+        "category": "AI Tools",
+        "description": "Google tool to train a simple AI model with your webcam or files, no code. Great to learn how image, sound and pose classifiers work."
+    },
+    {
+        "title": "Roboflow",
+        "url": "https://roboflow.com",
+        "category": "AI Tools",
+        "description": "Tools to label images and train computer vision models like object detection. Has many free public datasets."
+    },
+    {
+        "title": "Replit",
+        "url": "https://replit.com",
+        "category": "AI Tools",
+        "description": "Code and run programs in the browser in almost any language. Has an AI agent that can build small apps from a description."
+    },
+    {
+        "title": "Lovable",
+        "url": "https://lovable.dev",
+        "category": "AI Tools",
+        "description": "AI app builder. Describe a website or app in plain words and it writes the code, then you can edit and publish it."
+    },
+    {
+        "title": "Galaxy.ai Tools",
+        "url": "https://galaxy.ai/tools",
+        "category": "AI Tools",
+        "description": "Big collection of small free AI tools in one place: writing, image, video, PDF and more."
+    },
+    {
+        "title": "Agent Skills Directory",
+        "url": "https://skills.sh",
+        "category": "AI Tools",
+        "description": "Directory of agent skills: ready instruction packs you can add to AI coding agents like Claude Code."
+    },
+    {
+        "title": "Canva",
+        "url": "https://www.canva.com",
+        "category": "Design",
+        "description": "Easy online design tool for posters, slides, social posts, CVs and videos. Thousands of templates; free plan is enough for most work."
+    },
+    {
+        "title": "Adobe Express",
+        "url": "https://new.express.adobe.com",
+        "category": "Design",
+        "description": "Adobe Express: quick design and video tool like Canva, with Adobe fonts, templates and Firefly AI built in."
+    },
+    {
+        "title": "CapCut",
+        "url": "https://www.capcut.com",
+        "category": "Design",
+        "description": "Free video editor (web, PC and phone). Auto captions, effects, templates and easy cutting. Popular for TikTok and short videos."
+    },
+    {
+        "title": "draw.io",
+        "url": "https://app.diagrams.net",
+        "category": "Design",
+        "description": "draw.io: free diagram maker for flowcharts, circuits, UML and mind maps. Saves to your computer or Google Drive."
+    },
+    {
+        "title": "Behance",
+        "url": "https://www.behance.net",
+        "category": "Design",
+        "description": "Adobe's portfolio site for designers. Browse real projects for ideas on branding, UI, posters and illustration."
+    },
+    {
+        "title": "Pinterest",
+        "url": "https://www.pinterest.com",
+        "category": "Design",
+        "description": "Visual idea board. Search and save images for design ideas, outfits, room ideas, art references and more."
+    },
+    {
+        "title": "Freepik",
+        "url": "https://www.freepik.com",
+        "category": "Design",
+        "description": "Huge library of vectors, photos, icons and PSD files. Many free with credit; premium for more."
+    },
+    {
+        "title": "Vecteezy",
+        "url": "https://www.vecteezy.com",
+        "category": "Design",
+        "description": "Free and paid vectors, photos and videos. Good for backgrounds, icons and illustrations for slides and posters."
+    },
+    {
+        "title": "Brusheezy",
+        "url": "https://www.brusheezy.com",
+        "category": "Design",
+        "description": "Free Photoshop brushes, patterns, textures and PSD files shared by users."
+    },
+    {
+        "title": "Lucide Icons",
+        "url": "https://lucide.dev/icons",
+        "category": "Design",
+        "description": "Clean, free open-source icon set (SVG). Simple line icons that fit websites and apps; copy or download each one."
+    },
+    {
+        "title": "Calligraphr",
+        "url": "https://www.calligraphr.com",
+        "category": "Design",
+        "description": "Turn your own handwriting into a font. Print a template, write on it, scan it and download your font."
+    },
+    {
+        "title": "SlideModel Backgrounds",
+        "url": "https://slidemodel.com/templates/category/powerpoint/template-backgrounds",
+        "category": "Design",
+        "description": "PowerPoint background templates from SlideModel. Some free, most need a plan."
+    },
+    {
+        "title": "Free PowerPoint Templates",
+        "url": "https://free-powerpoint-templates-download.com",
+        "category": "Design",
+        "description": "Free PowerPoint and Google Slides templates for school and work presentations."
+    },
+    {
+        "title": "Google Fonts",
+        "url": "https://fonts.google.com",
+        "category": "Fonts",
+        "description": "Free, open fonts you can use anywhere, for websites, documents and print. Easy to preview and pair fonts."
+    },
+    {
+        "title": "Adobe Fonts",
+        "url": "https://fonts.adobe.com/fonts",
+        "category": "Fonts",
+        "description": "Adobe Fonts: high-quality fonts included with Adobe Creative Cloud, and a small free set with a free Adobe account."
+    },
+    {
+        "title": "DaFont",
+        "url": "https://www.dafont.com",
+        "category": "Fonts",
+        "description": "Big archive of free fonts sorted by style: fancy, gothic, handwritten, pixel and more. Check each font's license before commercial use."
+    },
+    {
+        "title": "FontSpace",
+        "url": "https://www.fontspace.com",
+        "category": "Fonts",
+        "description": "Free fonts with clear license labels, so you can filter for ones allowed in commercial work."
+    },
+    {
+        "title": "1001 Fonts",
+        "url": "https://www.1001fonts.com",
+        "category": "Fonts",
+        "description": "Free fonts with live preview of your own text. Filters for free commercial use."
+    },
+    {
+        "title": "Pexels",
+        "url": "https://www.pexels.com",
+        "category": "Images & Wallpapers",
+        "description": "Free high-quality stock photos and videos. No credit needed, safe to use in projects."
+    },
+    {
+        "title": "PxHere",
+        "url": "https://pxhere.com",
+        "category": "Images & Wallpapers",
+        "description": "Free CC0 stock photos. You can use them anywhere without credit."
+    },
+    {
+        "title": "PNGWing",
+        "url": "https://www.pngwing.com",
+        "category": "Images & Wallpapers",
+        "description": "Transparent PNG images (no background), handy for posters and slides."
+    },
+    {
+        "title": "PNGEgg",
+        "url": "https://www.pngegg.com",
+        "category": "Images & Wallpapers",
+        "description": "Transparent PNG cut-outs of objects, logos and characters."
+    },
+    {
+        "title": "PNGFind",
+        "url": "https://www.pngfind.com",
+        "category": "Images & Wallpapers",
+        "description": "Transparent PNG search, for clip art and cut-outs without a background."
+    },
+    {
+        "title": "Wallpaper Flare",
+        "url": "https://www.wallpaperflare.com",
+        "category": "Images & Wallpapers",
+        "description": "HD and 4K wallpapers for PC and phone, sorted by tags like anime, nature and games."
+    },
+    {
+        "title": "Wallpaper Cave",
+        "url": "https://wallpapercave.com",
+        "category": "Images & Wallpapers",
+        "description": "Wallpaper collections made by users, grouped by theme. Good for anime and game wallpapers."
+    },
+    {
+        "title": "Alpha Coders",
+        "url": "https://alphacoders.com",
+        "category": "Images & Wallpapers",
+        "description": "Wallpaper Abyss and more: big library of HD and 4K wallpapers, plus avatars and art."
+    },
+    {
+        "title": "UHD Paper",
+        "url": "https://www.uhdpaper.com",
+        "category": "Images & Wallpapers",
+        "description": "4K and 8K wallpapers, many from games and anime, in PC and phone sizes."
+    },
+    {
+        "title": "Peakpx",
+        "url": "https://www.peakpx.com",
+        "category": "Images & Wallpapers",
+        "description": "HD wallpapers for phone and desktop, with easy size filters."
+    },
+    {
+        "title": "MotionBGs",
+        "url": "https://motionbgs.com",
+        "category": "Images & Wallpapers",
+        "description": "Live (animated) wallpapers for Wallpaper Engine, phones and PC. Lots of anime and game scenes."
+    },
+    {
+        "title": "Programiz",
+        "url": "https://www.programiz.com",
+        "category": "Coding & Learning",
+        "description": "Beginner-friendly tutorials for Python, C, C++, Java and more, with examples and short exercises."
+    },
+    {
+        "title": "Programiz C++ Compiler",
+        "url": "https://www.programiz.com/cpp-programming/online-compiler",
+        "category": "Coding & Learning",
+        "description": "Run C++ code in your browser. No install, good for quick tests and homework checks."
+    },
+    {
+        "title": "W3Schools",
+        "url": "https://www.w3schools.com",
+        "category": "Coding & Learning",
+        "description": "Classic tutorials and references for HTML, CSS, JavaScript, SQL and Python. Every page has a 'Try it yourself' editor."
+    },
+    {
+        "title": "freeCodeCamp",
+        "url": "https://www.freecodecamp.org",
+        "category": "Coding & Learning",
+        "description": "Free coding courses with certificates: web design, JavaScript, Python, data science. Learn by doing projects."
+    },
+    {
+        "title": "The Odin Project",
+        "url": "https://www.theodinproject.com",
+        "category": "Coding & Learning",
+        "description": "Free full web development course (HTML, CSS, JavaScript, React or Rails). Project-based, like a real bootcamp."
+    },
+    {
+        "title": "Codédex",
+        "url": "https://www.codedex.io",
+        "category": "Coding & Learning",
+        "description": "Learn to code with game-style lessons and projects. Fun for Python, HTML/CSS and JavaScript beginners."
+    },
+    {
+        "title": "roadmap.sh",
+        "url": "https://roadmap.sh",
+        "category": "Coding & Learning",
+        "description": "Step-by-step roadmaps for careers like frontend, backend, AI and DevOps. Shows what to learn and in what order."
+    },
+    {
+        "title": "LeetCode",
+        "url": "https://leetcode.com",
+        "category": "Coding & Learning",
+        "description": "Coding problems for practice and job interviews. Sorted by topic and difficulty, with community solutions."
+    },
+    {
+        "title": "Flexbox Froggy",
+        "url": "https://flexboxfroggy.com",
+        "category": "Coding & Learning",
+        "description": "Small game that teaches CSS Flexbox by moving frogs to lily pads. Great to finally understand layout."
+    },
+    {
+        "title": "Vim Hero",
+        "url": "https://www.vim-hero.com",
+        "category": "Coding & Learning",
+        "description": "Interactive lessons to learn Vim keyboard shortcuts step by step in the browser."
+    },
+    {
+        "title": "CS Visualizations",
+        "url": "https://csvistool.com",
+        "category": "Coding & Learning",
+        "description": "Animations of data structures and algorithms (sorting, trees, graphs). Watch them run step by step."
+    },
+    {
+        "title": "JavaFX Docs",
+        "url": "https://fxdocs.github.io/docs/html5",
+        "category": "Coding & Learning",
+        "description": "Free JavaFX book in one web page: layouts, controls, CSS and more, with code examples."
+    },
+    {
+        "title": "Kaggle",
+        "url": "https://www.kaggle.com",
+        "category": "Coding & Learning",
+        "description": "Data science platform with free notebooks (GPU too), courses and competitions. Great to practice machine learning."
+    },
+    {
+        "title": "Kaggle Datasets",
+        "url": "https://www.kaggle.com/datasets",
+        "category": "Coding & Learning",
+        "description": "Thousands of free datasets on any topic, ready to download for projects and assignments."
+    },
+    {
+        "title": "Brilliant",
+        "url": "https://brilliant.org",
+        "category": "Coding & Learning",
+        "description": "Interactive lessons in math, science and computer science. Learn by solving small puzzles. Mostly paid."
+    },
+    {
+        "title": "p5.js Editor",
+        "url": "https://editor.p5js.org",
+        "category": "Coding & Learning",
+        "description": "Online editor for p5.js, a simple JavaScript library for drawing, animation and creative coding."
+    },
+    {
+        "title": "QuickRef.ME",
+        "url": "https://quickref.me",
+        "category": "Coding & Learning",
+        "description": "Cheat sheets for many languages and tools (Python, Git, Vim, regex and more) on one page each."
+    },
+    {
+        "title": "Exceljet",
+        "url": "https://exceljet.net",
+        "category": "Coding & Learning",
+        "description": "Clear Excel formulas and function guides with examples. Great when you forget how VLOOKUP or XLOOKUP works."
+    },
+    {
+        "title": "GitHub",
+        "url": "https://github.com",
+        "category": "Developer Tools",
+        "description": "Where code lives. Host your projects (like Aaru), find open-source tools and work with others."
+    },
+    {
+        "title": "Vercel",
+        "url": "https://vercel.com",
+        "category": "Developer Tools",
+        "description": "Hosting for websites and web apps. Connect a GitHub repo and it publishes on every push. Aaru is hosted here."
+    },
+    {
+        "title": "Can I use",
+        "url": "https://caniuse.com",
+        "category": "Developer Tools",
+        "description": "Check if a CSS or JavaScript feature works in each browser before you use it."
+    },
+    {
+        "title": "Public APIs",
+        "url": "https://github.com/public-apis/public-apis",
+        "category": "Developer Tools",
+        "description": "Big list of free public APIs (weather, movies, games and more) to use in your own projects."
+    },
+    {
+        "title": "Lorem Ipsum",
+        "url": "https://www.lipsum.com",
+        "category": "Developer Tools",
+        "description": "Generate Lorem Ipsum filler text for layouts and mockups."
+    },
+    {
+        "title": "Awesome Windows",
+        "url": "https://github.com/0pandadev/awesome-windows",
+        "category": "Developer Tools",
+        "description": "Curated list of good Windows apps and tools: productivity, dev, customization and more."
+    },
+    {
+        "title": "AlternativeTo",
+        "url": "https://alternativeto.net",
+        "category": "Developer Tools",
+        "description": "Find alternatives to any app, filtered by free, open source and platform."
+    },
+    {
+        "title": "Desmos Graphing",
+        "url": "https://www.desmos.com/calculator",
+        "category": "Math & Science",
+        "description": "Free graphing calculator. Plot functions, sliders, tables and regressions. Great for math and physics."
+    },
+    {
+        "title": "Desmos Geometry",
+        "url": "https://www.desmos.com/geometry",
+        "category": "Math & Science",
+        "description": "Desmos geometry tool for constructions with points, lines, circles and transformations."
+    },
+    {
+        "title": "GeoGebra 3D",
+        "url": "https://www.geogebra.org/3d",
+        "category": "Math & Science",
+        "description": "GeoGebra 3D calculator. Plot surfaces, vectors and solids and rotate them. Useful for calculus and mechanics."
+    },
+    {
+        "title": "Wolfram Alpha",
+        "url": "https://www.wolframalpha.com",
+        "category": "Math & Science",
+        "description": "Computational knowledge engine. Solves equations, integrals, unit conversions and facts. Step-by-step needs Pro."
+    },
+    {
+        "title": "Symbolab",
+        "url": "https://www.symbolab.com",
+        "category": "Math & Science",
+        "description": "Math solver with step-by-step solutions for algebra, calculus and more."
+    },
+    {
+        "title": "Cymath",
+        "url": "https://www.cymath.com",
+        "category": "Math & Science",
+        "description": "Free math solver with steps, mostly for algebra and calculus homework."
+    },
+    {
+        "title": "Circuit Simulator",
+        "url": "https://falstad.com/circuit",
+        "category": "Math & Science",
+        "description": "Circuit simulator in the browser. Build circuits and watch current and voltage move. Great for electrical courses."
+    },
+    {
+        "title": "Google Translate",
+        "url": "https://translate.google.com",
+        "category": "Language & Writing",
+        "description": "Google Translate for text, documents and websites. Supports Khmer, French and many more."
+    },
+    {
+        "title": "Grammarly",
+        "url": "https://www.grammarly.com",
+        "category": "Language & Writing",
+        "description": "Writing checker for grammar, spelling and tone. Has a browser extension that works on most websites."
+    },
+    {
+        "title": "QuillBot",
+        "url": "https://quillbot.com",
+        "category": "Language & Writing",
+        "description": "Paraphrasing tool, plus grammar checker, summarizer and citation maker."
+    },
+    {
+        "title": "Power Thesaurus",
+        "url": "https://www.powerthesaurus.org",
+        "category": "Language & Writing",
+        "description": "Thesaurus built by users. Find synonyms and antonyms ranked by votes."
+    },
+    {
+        "title": "Longman Dictionary",
+        "url": "https://www.ldoceonline.com",
+        "category": "Language & Writing",
+        "description": "Longman dictionary. Clear simple definitions with example sentences and audio, good for English learners."
+    },
+    {
+        "title": "Wiktionary Khmer",
+        "url": "https://km.wiktionary.org",
+        "category": "Language & Writing",
+        "description": "Khmer Wiktionary: free Khmer dictionary made by users."
+    },
+    {
+        "title": "Vectorkh",
+        "url": "https://www.vectorkh.com",
+        "category": "Khmer",
+        "description": "Khmer design resources: vectors, logos, fonts and templates for Cambodian designers."
+    },
+    {
+        "title": "KH Khmer Cartoon",
+        "url": "https://www.youtube.com/@KHKhmerCartoon",
+        "category": "Khmer",
+        "description": "YouTube channel with cartoons dubbed in Khmer."
+    },
+    {
+        "title": "Goodreads",
+        "url": "https://www.goodreads.com",
+        "category": "Reading",
+        "description": "Track books you read, see reviews and find what to read next."
+    },
+    {
+        "title": "Page by Page Books",
+        "url": "https://www.pagebypagebooks.com/authorlist.html",
+        "category": "Reading",
+        "description": "Free classic books (public domain) to read online, page by page, sorted by author."
+    },
+    {
+        "title": "American Literature",
+        "url": "https://americanliterature.com",
+        "category": "Reading",
+        "description": "Free classic short stories, poems and novels. Good for English reading practice."
+    },
+    {
+        "title": "Wordle",
+        "url": "https://www.nytimes.com/games/wordle/index.html",
+        "category": "Games",
+        "description": "The original daily Wordle: guess the 5-letter word in 6 tries."
+    },
+    {
+        "title": "Connections",
+        "url": "https://www.nytimes.com/games/connections",
+        "category": "Games",
+        "description": "NYT Connections: group 16 words into 4 hidden categories."
+    },
+    {
+        "title": "Wordle Unlimited",
+        "url": "https://wordlegame.org",
+        "category": "Games",
+        "description": "Unlimited Wordle with different word lengths and languages."
+    },
+    {
+        "title": "Antiwordle",
+        "url": "https://www.antiwordle.com",
+        "category": "Games",
+        "description": "Reverse Wordle: try NOT to guess the word for as long as you can."
+    },
+    {
+        "title": "Make Your Own Wordle",
+        "url": "https://mywordle.strivemath.com",
+        "category": "Games",
+        "description": "Make your own Wordle with any word and share the link with friends."
+    },
+    {
+        "title": "Hardle",
+        "url": "https://hardle.org",
+        "category": "Games",
+        "description": "Harder Wordle: the colours don't tell you which letter is right."
+    },
+    {
+        "title": "Pixletters",
+        "url": "https://pixletters.com",
+        "category": "Games",
+        "description": "Pixel picture word puzzle game, Wordle style."
+    },
+    {
+        "title": "Contexto",
+        "url": "https://contexto.me",
+        "category": "Games",
+        "description": "Guess the secret word. Each guess shows how close it is in meaning."
+    },
+    {
+        "title": "Worldle",
+        "url": "https://worldle.teuteuf.fr",
+        "category": "Games",
+        "description": "Guess the country from its shape. Daily geography game."
+    },
+    {
+        "title": "Worldle Map Game",
+        "url": "https://worldlegame.io",
+        "category": "Games",
+        "description": "Map-based country guessing game with unlimited plays."
+    },
+    {
+        "title": "Google Feud",
+        "url": "https://googlefeud.com",
+        "category": "Games",
+        "description": "Guess how Google autocompletes a search. Funny party game."
+    },
+    {
+        "title": "Neal.fun",
+        "url": "https://neal.fun",
+        "category": "Games",
+        "description": "Neal Agarwal's fun interactive sites: Spend Bill Gates' Money, The Password Game, Infinite Craft and more."
+    },
+    {
+        "title": "Human Benchmark",
+        "url": "https://humanbenchmark.com",
+        "category": "Games",
+        "description": "Test your reaction time, memory and aim with small games, and compare with others."
+    },
+    {
+        "title": "Chess.com",
+        "url": "https://www.chess.com",
+        "category": "Games",
+        "description": "Play chess online, solve puzzles and take lessons."
+    },
+    {
+        "title": "Paper.io",
+        "url": "https://paper-io.com",
+        "category": "Games",
+        "description": "Simple browser game: capture land with your trail and avoid other players."
+    },
+    {
+        "title": "Dino Swords",
+        "url": "https://dinoswords.gg",
+        "category": "Games",
+        "description": "The Chrome dinosaur game with 26 weapons. Silly and fun."
+    },
+    {
+        "title": "HowLongToBeat",
+        "url": "https://howlongtobeat.com",
+        "category": "Games",
+        "description": "See how long a game takes to beat: main story, extras and 100 percent."
+    },
+    {
+        "title": "Bracket HQ",
+        "url": "https://brackethq.com",
+        "category": "Games",
+        "description": "Make tournament brackets for games or competitions."
+    },
+    {
+        "title": "Wheel of Names",
+        "url": "https://wheelofnames.com",
+        "category": "Games",
+        "description": "Spin a wheel to pick a random name or choice. Great for class or friends."
+    },
+    {
+        "title": "OKIAIMX Aim Trainer",
+        "url": "https://okiaimx.com",
+        "category": "Games",
+        "description": "Aim trainer in the browser to warm up for FPS games."
+    },
+    {
+        "title": "Territory War 2006",
+        "url": "https://www.webdesignmuseum.org/flash-games/territory-war-in-2006",
+        "category": "Games",
+        "description": "Play the old Flash game Territory War again in the browser."
+    },
+    {
+        "title": "GameLoop Emulator",
+        "url": "https://www.gameloop.com",
+        "category": "Games",
+        "description": "Android emulator for PC, mainly for mobile games like PUBG Mobile and CODM."
+    },
+    {
+        "title": "Twitch",
+        "url": "https://www.twitch.tv",
+        "category": "Games",
+        "description": "Live streams of games, music and chat. Watch your favourite streamers."
+    },
+    {
+        "title": "Imgflip Meme Generator",
+        "url": "https://imgflip.com/memegenerator",
+        "category": "Games",
+        "description": "Make memes fast with popular templates or your own image."
+    },
+    {
+        "title": "Paimon.moe",
+        "url": "https://paimon.moe",
+        "category": "Genshin Impact",
+        "description": "Genshin Impact helper: wish counter and pity tracker, material calculator and timeline."
+    },
+    {
+        "title": "HoYoLAB",
+        "url": "https://www.hoyolab.com",
+        "category": "Genshin Impact",
+        "description": "HoYoverse official community: daily check-in rewards, news, guides and your game stats."
+    },
+    {
+        "title": "MondLab",
+        "url": "https://mondlab.net",
+        "category": "Genshin Impact",
+        "description": "Genshin character builds, artifact advice and data."
+    },
+    {
+        "title": "MondLab Teams",
+        "url": "https://mondlab.net/teams",
+        "category": "Genshin Impact",
+        "description": "Genshin team comps and how they work."
+    },
+    {
+        "title": "Genshin Artifacts",
+        "url": "https://genshin-artifacts.vercel.app",
+        "category": "Genshin Impact",
+        "description": "Rate and compare your Genshin artifacts."
+    },
+    {
+        "title": "Spiral Abyss Guide",
+        "url": "https://spiralabyss.org",
+        "category": "Genshin Impact",
+        "description": "Spiral Abyss guide: current floors, enemies and team usage stats."
+    },
+    {
+        "title": "Aternos",
+        "url": "https://aternos.org",
+        "category": "Game Mods & Servers",
+        "description": "Free Minecraft server hosting. Starts when you need it, good for playing with friends."
+    },
+    {
+        "title": "Chunker",
+        "url": "https://www.chunker.app",
+        "category": "Game Mods & Servers",
+        "description": "Official Minecraft world converter between Java and Bedrock. Now a free download app, open source."
+    },
+    {
+        "title": "BTD6 Nexus Mods",
+        "url": "https://www.nexusmods.com/bloonstd6/mods",
+        "category": "Game Mods & Servers",
+        "description": "Bloons TD 6 mods on Nexus Mods."
+    },
+    {
+        "title": "BTD6 Mod Browser",
+        "url": "https://gurrenm3.github.io/BTD-Mod-Helper/mod-browser",
+        "category": "Game Mods & Servers",
+        "description": "Browse BTD6 mods made for BTD Mod Helper."
+    },
+    {
+        "title": "BTD Mod Helper Releases",
+        "url": "https://github.com/gurrenm3/BTD-Mod-Helper/releases",
+        "category": "Game Mods & Servers",
+        "description": "Download BTD Mod Helper, needed to run most BTD6 mods."
+    },
+    {
+        "title": "YouTube",
+        "url": "https://www.youtube.com",
+        "category": "Movies & Video",
+        "description": "Videos on everything: lectures, tutorials, music and entertainment."
+    },
+    {
+        "title": "Vimeo",
+        "url": "https://vimeo.com",
+        "category": "Movies & Video",
+        "description": "High-quality video hosting, many short films and creative work."
+    },
+    {
+        "title": "The Movie Database",
+        "url": "https://www.themoviedb.org",
+        "category": "Movies & Video",
+        "description": "TMDB: big free database of movies and TV shows, with cast, ratings and where to watch."
+    },
+    {
+        "title": "Rotten Tomatoes",
+        "url": "https://www.rottentomatoes.com",
+        "category": "Movies & Video",
+        "description": "Movie and TV reviews from critics and fans. (Replaces Flixster, which closed and now goes to Fandango.)"
+    },
+    {
+        "title": "Arrowverse (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Arrowverse",
+        "category": "Movies & Video",
+        "description": "Wikipedia page for the Arrowverse, with the full list of shows and watch order."
+    },
+    {
+        "title": "Genius",
+        "url": "https://genius.com",
+        "category": "Music & Audio",
+        "description": "Song lyrics with explanations of meanings and references."
+    },
+    {
+        "title": "AZLyrics",
+        "url": "https://www.azlyrics.com",
+        "category": "Music & Audio",
+        "description": "Simple lyrics site, fast and clean."
+    },
+    {
+        "title": "Lyrical Nonsense",
+        "url": "https://www.lyrical-nonsense.com",
+        "category": "Music & Audio",
+        "description": "Japanese song lyrics with romaji and English translations. Good for anime songs."
+    },
+    {
+        "title": "Moises",
+        "url": "https://studio.moises.ai",
+        "category": "Music & Audio",
+        "description": "Separate vocals, drums and bass from any song with AI. Change key and speed too."
+    },
+    {
+        "title": "X-Minus",
+        "url": "https://x-minus.pro",
+        "category": "Music & Audio",
+        "description": "Remove vocals to make karaoke tracks, and change key or tempo."
+    },
+    {
+        "title": "Mixkit Sound Effects",
+        "url": "https://mixkit.co/free-sound-effects",
+        "category": "Music & Audio",
+        "description": "Free sound effects for videos and projects. No sign-up."
+    },
+    {
+        "title": "Online Pianist",
+        "url": "https://www.onlinepianist.com/virtual-piano",
+        "category": "Music & Audio",
+        "description": "Play piano with your keyboard or mouse. Good for trying songs."
+    },
+    {
+        "title": "CloudConvert",
+        "url": "https://cloudconvert.com",
+        "category": "Utilities",
+        "description": "Convert almost any file type: documents, images, audio, video and ebooks."
+    },
+    {
+        "title": "FreeConvert",
+        "url": "https://www.freeconvert.com",
+        "category": "Utilities",
+        "description": "Convert and compress files online, including big videos."
+    },
+    {
+        "title": "Convertio PNG to ICO",
+        "url": "https://convertio.co/png-ico",
+        "category": "Utilities",
+        "description": "Convert PNG to ICO, for website favicons and Windows icons."
+    },
+    {
+        "title": "remove.bg",
+        "url": "https://www.remove.bg",
+        "category": "Utilities",
+        "description": "Remove image background in one click."
+    },
+    {
+        "title": "iLoveIMG",
+        "url": "https://www.iloveimg.com",
+        "category": "Utilities",
+        "description": "Image tools: compress, resize, crop, convert and edit in batches."
+    },
+    {
+        "title": "RedKetchup Image Resizer",
+        "url": "https://redketchup.io/image-resizer",
+        "category": "Utilities",
+        "description": "Resize and crop images to exact sizes, with presets for social media."
+    },
+    {
+        "title": "Pixelcut Upscaler",
+        "url": "https://www.pixelcut.ai/image-upscaler",
+        "category": "Utilities",
+        "description": "AI upscaler: make small images bigger and sharper."
+    },
+    {
+        "title": "Upscale.media",
+        "url": "https://www.upscale.media",
+        "category": "Utilities",
+        "description": "AI image upscaler up to 4x, also makes photos sharper."
+    },
+    {
+        "title": "Online OCR",
+        "url": "https://www.onlineocr.net",
+        "category": "Utilities",
+        "description": "Get text from images and scanned PDFs (OCR), to Word or text."
+    },
+    {
+        "title": "LightPDF",
+        "url": "https://lightpdf.com",
+        "category": "Utilities",
+        "description": "PDF tools: edit, convert, merge, compress and chat with PDF using AI."
+    },
+    {
+        "title": "QR Code Generator",
+        "url": "https://www.qr-code-generator.com",
+        "category": "Utilities",
+        "description": "Make QR codes for links, Wi-Fi and contact cards. Static codes are free."
+    },
+    {
+        "title": "YouTube Transcript Generator",
+        "url": "https://www.youtube-transcript.io",
+        "category": "Utilities",
+        "description": "Get the transcript of a YouTube video, then copy or summarize it."
+    },
+    {
+        "title": "Speedtest",
+        "url": "https://www.speedtest.net",
+        "category": "Utilities",
+        "description": "Test your internet speed: download, upload and ping."
+    },
+    {
+        "title": "Waveform Bufferbloat Test",
+        "url": "https://www.waveform.com/tools/bufferbloat",
+        "category": "Utilities",
+        "description": "Test bufferbloat: how much your internet lags when busy. Explains game lag."
+    },
+    {
+        "title": "DNS Speed Test",
+        "url": "https://dnsspeedtest.online",
+        "category": "Utilities",
+        "description": "Compare DNS servers to find the fastest one for you."
+    },
+    {
+        "title": "NextDNS",
+        "url": "https://nextdns.io",
+        "category": "Utilities",
+        "description": "DNS service that blocks ads, trackers and bad sites on all your devices."
+    },
+    {
+        "title": "Password Strength Meter",
+        "url": "https://www.passwordmonster.com",
+        "category": "Utilities",
+        "description": "Check how strong a password is and how long it would take to crack. Don't type your real passwords."
+    },
+    {
+        "title": "SuperCook",
+        "url": "https://www.supercook.com",
+        "category": "Everyday",
+        "description": "Type the ingredients you have and it finds recipes you can cook now."
+    },
+    {
+        "title": "CopyKat Recipes",
+        "url": "https://copykat.com",
+        "category": "Everyday",
+        "description": "Copycat recipes to make famous restaurant dishes at home."
+    },
+    {
+        "title": "wikiHow",
+        "url": "https://www.wikihow.com",
+        "category": "Everyday",
+        "description": "Step-by-step how-to guides with pictures, for almost any everyday task."
+    },
+    {
+        "title": "iFixit",
+        "url": "https://www.ifixit.com",
+        "category": "Everyday",
+        "description": "Free repair guides for phones, laptops, consoles and more, with photos. Also sells tools and parts."
+    },
+    {
+        "title": "Moongiant",
+        "url": "https://www.moongiant.com",
+        "category": "Everyday",
+        "description": "Moon phase today and on any date, with a calendar."
+    },
+    {
+        "title": "Turbolearn",
+        "url": "https://www.turbolearn.ai",
+        "category": "Study Tools",
+        "description": "AI study helper: turns lectures, videos and PDFs into notes, flashcards and quizzes."
+    },
+    {
+        "title": "Turbo AI",
+        "url": "https://www.turbo.ai",
+        "category": "Study Tools",
+        "description": "Turbo AI, same team as Turbolearn: note taking and study tools from recordings and files."
+    },
+    {
+        "title": "Studley AI",
+        "url": "https://www.studley.ai",
+        "category": "Study Tools",
+        "description": "AI study tool: makes flashcards, quizzes and summaries from your notes or files."
+    },
+    {
+        "title": "Atlas",
+        "url": "https://www.atlas.org",
+        "category": "Study Tools",
+        "description": "AI study assistant that helps with homework questions and explains steps."
+    },
+    {
+        "title": "Learn Anything",
+        "url": "https://learn-anything.xyz",
+        "category": "Study Tools",
+        "description": "Community-made learning paths for any topic, with the best free resources linked."
+    },
+    {
+        "title": "JSTOR",
+        "url": "https://www.jstor.org",
+        "category": "Research",
+        "description": "Digital library of academic journals and books. Some free; full access through a school."
+    },
+    {
+        "title": "Scimago Journal Rank",
+        "url": "https://www.scimagojr.com",
+        "category": "Research",
+        "description": "Journal rankings (SJR and quartiles Q1 to Q4). Check how good a journal is."
+    },
+    {
+        "title": "Scopus Sources",
+        "url": "https://www.scopus.com/sources",
+        "category": "Research",
+        "description": "Scopus source list: check if a journal is indexed in Scopus."
+    },
+    {
+        "title": "Beall's List",
+        "url": "https://beallslist.net",
+        "category": "Research",
+        "description": "List of possible predatory journals and publishers. Check before you publish or cite."
+    },
+    {
+        "title": "Our World in Data",
+        "url": "https://ourworldindata.org",
+        "category": "Research",
+        "description": "Charts and data on world problems: health, energy, climate, education and more. Free to reuse."
+    },
+    {
+        "title": "U.S. Census Bureau",
+        "url": "https://www.census.gov",
+        "category": "Research",
+        "description": "U.S. Census Bureau: official US population and economic data."
+    },
+    {
+        "title": "Observatory of Economic Complexity",
+        "url": "https://oec.world",
+        "category": "Research",
+        "description": "Observatory of Economic Complexity: trade data, what each country exports and imports."
+    },
+    {
+        "title": "Ethnologue",
+        "url": "https://www.ethnologue.com",
+        "category": "Research",
+        "description": "Reference for the world's languages: where they are spoken and how many speakers."
+    },
+    {
+        "title": "SnapYT",
+        "url": "https://www.snapyt.app",
+        "category": "Downloaders",
+        "description": "Download YouTube videos and audio as MP4 or MP3."
+    },
+    {
+        "title": "Y2mate",
+        "url": "https://y2mate.tools",
+        "category": "Downloaders",
+        "description": "YouTube to MP3 and MP4 converter. Full of ads, use an ad blocker."
+    },
+    {
+        "title": "SaveFrom",
+        "url": "https://savefrom.net",
+        "category": "Downloaders",
+        "description": "Download videos from YouTube, Facebook, Instagram and more by pasting the link."
+    },
+    {
+        "title": "PasteDownload",
+        "url": "https://pastedownload.com",
+        "category": "Downloaders",
+        "description": "Paste a link to download video or audio from many sites."
+    },
+    {
+        "title": "X2Download",
+        "url": "https://x2download.app",
+        "category": "Downloaders",
+        "description": "YouTube downloader for MP4 and MP3 in different qualities."
+    },
+    {
+        "title": "SnapSave",
+        "url": "https://snapsave.app",
+        "category": "Downloaders",
+        "description": "Download Facebook videos in HD."
+    },
+    {
+        "title": "Snapinsta",
+        "url": "https://snapinsta.app",
+        "category": "Downloaders",
+        "description": "Download Instagram photos, videos, reels and stories."
+    },
+    {
+        "title": "SnapTik",
+        "url": "https://snaptik.app",
+        "category": "Downloaders",
+        "description": "Download TikTok videos without watermark."
+    },
+    {
+        "title": "TikVid",
+        "url": "https://tikvid.io",
+        "category": "Downloaders",
+        "description": "TikTok video downloader without watermark, also MP3."
+    },
+    {
+        "title": "ttsave",
+        "url": "https://ttsave.app",
+        "category": "Downloaders",
+        "description": "TikTok downloader: videos without watermark, MP3 and profile pictures."
+    },
+    {
+        "title": "cobalt",
+        "url": "https://cobalt.tools",
+        "category": "Downloaders",
+        "description": "Clean, ad-free downloader for YouTube, TikTok, Twitter, Instagram and more. Open source."
+    },
+    {
+        "title": "Torrent X",
+        "url": "https://1337x.to",
+        "category": "Torrents and software",
+        "description": "Torrent index for movies, games, software and more. Watch out for fake uploads and ads."
+    },
+    {
+        "title": "Torrent Xx",
+        "url": "https://1337xx.to",
+        "category": "Torrents and software",
+        "description": "Mirror of 1337x torrent site."
+    },
+    {
+        "title": "GetIntoPC",
+        "url": "https://getintopc.com",
+        "category": "Torrents and software",
+        "description": "Software download site. Files can carry malware, scan everything."
+    },
+    {
+        "title": "Haxnode",
+        "url": "https://haxnode.net",
+        "category": "Torrents and software",
+        "description": "Software download site. Scan files before running."
+    },
+    {
+        "title": "Softlay",
+        "url": "https://softlay.com",
+        "category": "Torrents and software",
+        "description": "Software download site. Scan files before running."
+    },
+    {
+        "title": "igg-games",
+        "url": "https://igg-games.com",
+        "category": "PC games",
+        "description": "PC game download site. Heavy ads, use an ad blocker."
+    },
+    {
+        "title": "RepackGames",
+        "url": "https://repack-games.com",
+        "category": "PC games",
+        "description": "PC game repacks download site."
+    },
+    {
+        "title": "HisGames",
+        "url": "https://hisgames.org",
+        "category": "PC games",
+        "description": "PC game download site."
+    },
+    {
+        "title": "Skidrow & Reloaded",
+        "url": "https://skidrowreloaded.com",
+        "category": "PC games",
+        "description": "PC game download site. Not the real Skidrow group, lots of ads."
+    },
+    {
+        "title": "SteamUnlocked",
+        "url": "https://steamunlocked.net",
+        "category": "PC games",
+        "description": "PC game downloads, pre-installed. Ads and fake buttons, be careful."
+    },
+    {
+        "title": "Oceans of Games",
+        "url": "https://oceansofgamess.com",
+        "category": "PC games",
+        "description": "PC game download site."
+    },
+    {
+        "title": "AnkerGames",
+        "url": "https://ankergames.net",
+        "category": "PC games",
+        "description": "PC game download site."
+    },
+    {
+        "title": "Steamrip",
+        "url": "https://steamrip.com",
+        "category": "PC games",
+        "description": "PC game downloads, pre-installed Steam games."
+    },
+    {
+        "title": "HollyMovieHD",
+        "url": "https://hollymoviehd.cc",
+        "category": "Movies, TV and anime",
+        "description": "Movie and TV streaming site."
+    },
+    {
+        "title": "Showbox Movies",
+        "url": "https://showboxmovies.net",
+        "category": "Movies, TV and anime",
+        "description": "Movie and TV streaming site."
+    },
+    {
+        "title": "MoviesJoy",
+        "url": "https://moviesjoy.to",
+        "category": "Movies, TV and anime",
+        "description": "Movie and TV streaming site."
+    },
+    {
+        "title": "SolarMovie",
+        "url": "https://solarmovie.cr",
+        "category": "Movies, TV and anime",
+        "description": "Movie and TV streaming site."
+    },
+    {
+        "title": "HDToday",
+        "url": "https://hdtoday.tv",
+        "category": "Movies, TV and anime",
+        "description": "Movie and TV streaming site."
+    },
+    {
+        "title": "CineHD",
+        "url": "https://cinehd.vc",
+        "category": "Movies, TV and anime",
+        "description": "Movie streaming site."
+    },
+    {
+        "title": "CineHD (CC)",
+        "url": "https://cinehd.cc",
+        "category": "Movies, TV and anime",
+        "description": "Mirror of CineHD."
+    },
+    {
+        "title": "CineHD (XYZ)",
+        "url": "https://cinehd.xyz",
+        "category": "Movies, TV and anime",
+        "description": "Mirror of CineHD."
+    },
+    {
+        "title": "Vidbox",
+        "url": "https://vidbox.vc",
+        "category": "Movies, TV and anime",
+        "description": "Movie and TV streaming site."
+    },
+    {
+        "title": "Rivestream",
+        "url": "https://rivestream.org",
+        "category": "Movies, TV and anime",
+        "description": "Movie and TV streaming site."
+    },
+    {
+        "title": "Filmpire",
+        "url": "https://filmpire.sc",
+        "category": "Movies, TV and anime",
+        "description": "Movie streaming site."
+    },
+    {
+        "title": "9anime",
+        "url": "https://9animetv.to",
+        "category": "Movies, TV and anime",
+        "description": "Anime streaming site. Domains change often."
+    },
+    {
+        "title": "Zoro",
+        "url": "https://zoro.to",
+        "category": "Movies, TV and anime",
+        "description": "Old anime streaming site. This domain is likely dead now."
+    },
+    {
+        "title": "AnimeSuge",
+        "url": "https://animesuge.cz",
+        "category": "Movies, TV and anime",
+        "description": "Anime streaming site."
+    },
+    {
+        "title": "YIFY Subtitles",
+        "url": "https://yifysubtitles.ch",
+        "category": "Movies, TV and anime",
+        "description": "Subtitles for movies in many languages."
+    },
+    {
+        "title": "Kolab Khmer",
+        "url": "https://kolabkhmer.com",
+        "category": "Khmer streaming",
+        "description": "Khmer-dubbed movies and dramas."
+    },
+    {
+        "title": "KhmerMov",
+        "url": "https://khmermov.com",
+        "category": "Khmer streaming",
+        "description": "Khmer-dubbed movies and series."
+    },
+    {
+        "title": "KhFullHD",
+        "url": "https://khfullhd.net",
+        "category": "Khmer streaming",
+        "description": "Khmer-dubbed movies in HD."
+    },
+    {
+        "title": "KhFlix",
+        "url": "https://khflix.com",
+        "category": "Khmer streaming",
+        "description": "Khmer-dubbed movies and dramas."
+    },
+    {
+        "title": "Video4Khmer",
+        "url": "https://video4khmer38.com",
+        "category": "Khmer streaming",
+        "description": "Khmer-dubbed Chinese, Thai and Korean dramas."
+    },
+    {
+        "title": "AsiaDrama",
+        "url": "https://asiadrama.net",
+        "category": "Khmer streaming",
+        "description": "Asian dramas with Khmer dubbing."
+    },
+    {
+        "title": "AnimeKH",
+        "url": "https://animekh.com",
+        "category": "Khmer streaming",
+        "description": "Anime dubbed or subbed in Khmer."
+    },
+    {
+        "title": "Z-Library",
+        "url": "https://z-library.cc",
+        "category": "Books and papers",
+        "description": "Z-Library ebook site. Domains change often."
+    },
+    {
+        "title": "Library Genesis (AC)",
+        "url": "https://libgen.ac",
+        "category": "Books and papers",
+        "description": "Library Genesis mirror for books and papers."
+    },
+    {
+        "title": "Library Genesis (Plus)",
+        "url": "https://libgen.plus",
+        "category": "Books and papers",
+        "description": "Library Genesis mirror for books and papers."
+    },
+    {
+        "title": "Anna's Archive (ORG)",
+        "url": "https://annas-archive.org",
+        "category": "Books and papers",
+        "description": "Anna's Archive: search engine across book and paper libraries."
+    },
+    {
+        "title": "Anna's Archive (GL)",
+        "url": "https://annas-archive.gl",
+        "category": "Books and papers",
+        "description": "Anna's Archive mirror."
+    },
+    {
+        "title": "Sci-Hub",
+        "url": "https://sci-hub.se",
+        "category": "Books and papers",
+        "description": "Sci-Hub: research papers by DOI."
+    },
+    {
+        "title": "PDF Drive",
+        "url": "https://pdfdrive.com",
+        "category": "Books and papers",
+        "description": "PDF ebook search site."
+    },
+    {
+        "title": "OceanofPDF",
+        "url": "https://oceanofpdf.com",
+        "category": "Books and papers",
+        "description": "Ebook PDF and EPUB download site."
+    },
+    {
+        "title": "Rave Book Search",
+        "url": "https://ravebooksearch.com",
+        "category": "Books and papers",
+        "description": "Ebook search engine."
+    },
+    {
+        "title": "Shadow Libraries",
+        "url": "https://shadowlibraries.github.io",
+        "category": "Books and papers",
+        "description": "Guide page listing shadow library sites and their mirrors."
+    },
+    {
+        "title": "Memory of the World",
+        "url": "https://library.memoryoftheworld.org",
+        "category": "Books and papers",
+        "description": "Memory of the World: free online library of books, run by a culture project."
+    },
+    {
+        "title": "AnyPS5",
+        "url": "https://github.com/boykopovar/AnyPS5",
+        "category": "Github Repos",
+        "description": "AnyPS5 source code on GitHub."
+    },
+    {
+        "title": "Google AI Studio",
+        "url": "https://aistudio.google.com",
+        "category": "AI Tools",
+        "description": "Google AI Studio: use Gemini models free, test prompts and get an API key."
+    },
+    {
+        "title": "OpenAI Platform",
+        "url": "https://platform.openai.com",
+        "category": "AI Tools",
+        "description": "OpenAI developer platform: API keys, playground, usage and docs."
+    },
+    {
+        "title": "Blackbox AI",
+        "url": "https://www.blackbox.ai",
+        "category": "AI Tools",
+        "description": "AI coding assistant: chat, code completion and code search."
+    },
+    {
+        "title": "Writesonic",
+        "url": "https://writesonic.com",
+        "category": "AI Tools",
+        "description": "AI writing tool for blogs, ads and SEO content."
+    },
+    {
+        "title": "Elai.io",
+        "url": "https://elai.io",
+        "category": "AI Tools",
+        "description": "Make videos with AI presenters (avatars) from text or slides."
+    },
+    {
+        "title": "Viewmax",
+        "url": "https://www.viewmax.io",
+        "category": "AI Tools",
+        "description": "AI video tools for short viral videos: clips, avatars and voice."
+    },
+    {
+        "title": "Kiri TTS",
+        "url": "https://www.kiritts.com",
+        "category": "AI Tools",
+        "description": "Kiri TTS: AI text to speech with natural voices."
+    },
+    {
+        "title": "Voice.ai",
+        "url": "https://voice.ai",
+        "category": "AI Tools",
+        "description": "Real-time AI voice changer for PC and Mac. Works in games and Discord."
+    },
+    {
+        "title": "Musicfy",
+        "url": "https://create.musicfy.lol",
+        "category": "AI Tools",
+        "description": "Musicfy: AI music and voice tool. Make AI covers, change voices and split stems."
+    },
+    {
+        "title": "Genny by LOVO",
+        "url": "https://genny.lovo.ai",
+        "category": "AI Tools",
+        "description": "LOVO Genny: AI voiceover and text to speech, with video editor."
+    },
+    {
+        "title": "QuickQR Art",
+        "url": "https://quickqr.art",
+        "category": "AI Tools",
+        "description": "Make artistic QR codes with AI that still scan."
+    },
+    {
+        "title": "ImgCreator.AI",
+        "url": "https://imgcreator.ai",
+        "category": "AI Tools",
+        "description": "AI image generator and editor: text to image, anime and product shots."
+    },
+    {
+        "title": "PicoClaw",
+        "url": "https://picoclaw.net",
+        "category": "AI Tools",
+        "description": "PicoClaw: very light AI assistant written in Go, runs on small devices."
+    },
+    {
+        "title": "PaperBleach",
+        "url": "https://paperbleach.ai",
+        "category": "Study Tools",
+        "description": "AI writing assistant for essays and papers."
+    },
+    {
+        "title": "Coddy",
+        "url": "https://coddy.tech",
+        "category": "Coding & Learning",
+        "description": "Learn to code with short daily lessons, like Duolingo for coding."
+    },
+    {
+        "title": "Coding Temple",
+        "url": "https://www.codingtemple.com",
+        "category": "Coding & Learning",
+        "description": "Online coding bootcamp for software, data and cybersecurity careers."
+    },
+    {
+        "title": "Aerostudents Courses",
+        "url": "https://www.aerostudents.com/courses",
+        "category": "Math & Science",
+        "description": "Free summaries of aerospace engineering courses from TU Delft: mechanics, calculus, materials and more. Good for mech eng."
+    },
+    {
+        "title": "Cadin360 CAD Practice",
+        "url": "https://link.cadin360.com/guest-dashboard/cad-practice/2d",
+        "category": "Math & Science",
+        "description": "CAD practice drawings (2D) to train for SolidWorks, AutoCAD or Fusion."
+    },
+    {
+        "title": "Context.dev",
+        "url": "https://www.context.dev",
+        "category": "Developer Tools",
+        "description": "API to scrape and crawl websites into clean data for AI agents."
+    },
+    {
+        "title": "MITRE ATT&CK",
+        "url": "https://attack.mitre.org",
+        "category": "Developer Tools",
+        "description": "MITRE ATT&CK: big knowledge base of hacker tactics and techniques. For cybersecurity study."
+    },
+    {
+        "title": "Cryptii",
+        "url": "https://cryptii.com",
+        "category": "Developer Tools",
+        "description": "Encode and decode text: Caesar, Vigenere, Base64, hex, morse and more."
+    },
+    {
+        "title": "Envato Elements",
+        "url": "https://elements.envato.com",
+        "category": "Design",
+        "description": "Envato Elements: templates, fonts, graphics, music and stock video. Paid subscription."
+    },
+    {
+        "title": "AppSample",
+        "url": "https://www.appsample.com",
+        "category": "Design",
+        "description": "Gallery of real app screens for UI and UX design ideas."
+    },
+    {
+        "title": "PaperMe",
+        "url": "https://paperme.pixzens.com/en",
+        "category": "Design",
+        "description": "Make custom printable paper: lined, grid, dot and music sheets."
+    },
+    {
+        "title": "MyPhotoshopBrushes",
+        "url": "https://myphotoshopbrushes.com",
+        "category": "Design",
+        "description": "Free Photoshop brushes, shapes, patterns and styles."
+    },
+    {
+        "title": "FontBolt",
+        "url": "https://www.fontbolt.com",
+        "category": "Fonts",
+        "description": "Font generator and downloads, including fonts from famous logos, albums and movies."
+    },
+    {
+        "title": "Pngtree",
+        "url": "https://pngtree.com",
+        "category": "Images & Wallpapers",
+        "description": "PNG images, backgrounds and templates. Free downloads per day, more with premium."
+    },
+    {
+        "title": "Adobe Stock",
+        "url": "https://stock.adobe.com",
+        "category": "Images & Wallpapers",
+        "description": "Adobe Stock: high-quality paid photos, vectors and videos."
+    },
+    {
+        "title": "waifu2x",
+        "url": "https://www.waifu2x.net",
+        "category": "Utilities",
+        "description": "Upscale anime-style images without blur, and remove noise."
+    },
+    {
+        "title": "Image to Text",
+        "url": "https://www.prepostseo.com/image-to-text",
+        "category": "Utilities",
+        "description": "Copy text from an image or screenshot (OCR)."
+    },
+    {
+        "title": "Online-Convert",
+        "url": "https://www.online-convert.com",
+        "category": "Utilities",
+        "description": "Convert files: images, audio, video, documents and ebooks."
+    },
+    {
+        "title": "Image Similarity Check",
+        "url": "https://www.imgonline.com.ua/eng/similarity-percent.php",
+        "category": "Utilities",
+        "description": "Compare two images and get how similar they are, in percent."
+    },
+    {
+        "title": "CompressJPEG Resizer",
+        "url": "https://compressjpeg.online/image-resizer",
+        "category": "Utilities",
+        "description": "Resize JPG, PNG and WebP images online."
+    },
+    {
+        "title": "PineTools",
+        "url": "https://pinetools.com",
+        "category": "Utilities",
+        "description": "Many small free tools: image edits, text tools, color tools and calculators."
+    },
+    {
+        "title": "Watermark Remover",
+        "url": "https://www.watermarkremover.io",
+        "category": "Utilities",
+        "description": "AI tool to remove watermarks and logos from images."
+    },
+    {
+        "title": "VPN Gate",
+        "url": "https://www.vpngate.net/en",
+        "category": "Utilities",
+        "description": "Free public VPN servers run by the University of Tsukuba (Japan) as a research project."
+    },
+    {
+        "title": "CyberGhost VPN",
+        "url": "https://www.cyberghostvpn.com",
+        "category": "Utilities",
+        "description": "CyberGhost: paid VPN service with many server countries."
+    },
+    {
+        "title": "Fsave",
+        "url": "https://fsave.io",
+        "category": "Downloaders",
+        "description": "Download videos from Facebook, Instagram and TikTok."
+    },
+    {
+        "title": "Yidio",
+        "url": "https://www.yidio.com",
+        "category": "Movies & Video",
+        "description": "Find where to stream any movie or show across services."
+    },
+    {
+        "title": "Project Gutenberg",
+        "url": "https://www.gutenberg.org",
+        "category": "Reading",
+        "description": "Project Gutenberg: over 70,000 free public-domain ebooks."
+    },
+    {
+        "title": "Internet Archive",
+        "url": "https://archive.org",
+        "category": "Reading",
+        "description": "Internet Archive: Wayback Machine for old webpages, plus free books, videos, music and software."
+    },
+    {
+        "title": "Britannica",
+        "url": "https://www.britannica.com",
+        "category": "Reading",
+        "description": "Encyclopedia Britannica: trusted articles written by experts."
+    },
+    {
+        "title": "Nature",
+        "url": "https://www.nature.com",
+        "category": "Research",
+        "description": "Nature journal: top science research and news."
+    },
+    {
+        "title": "World Bank Data",
+        "url": "https://data.worldbank.org",
+        "category": "Research",
+        "description": "World Bank open data: economy, population and development numbers for every country."
+    },
+    {
+        "title": "Chessigma",
+        "url": "https://www.chessigma.com",
+        "category": "Games",
+        "description": "Free chess game review and analysis, like chess.com review without the paywall."
+    },
+    {
+        "title": "Word.tips",
+        "url": "https://word.tips",
+        "category": "Games",
+        "description": "Word finder for Wordle, Scrabble and word games."
+    },
+    {
+        "title": "Dragon City",
+        "url": "https://www.dragoncitygame.com",
+        "category": "Games",
+        "description": "Dragon City official web store and game page."
+    },
+    {
+        "title": "Wand",
+        "url": "https://wand.com",
+        "category": "Games",
+        "description": "Wand: gaming platform with tools and mods for games."
+    },
+    {
+        "title": "Google Play Games",
+        "url": "https://play.google.com/store/games",
+        "category": "Games",
+        "description": "Google Play games store for Android and PC."
+    },
+    {
+        "title": "G2A",
+        "url": "https://www.g2a.com",
+        "category": "Games",
+        "description": "Game key marketplace with cheap keys from resellers. Check seller ratings."
+    },
+    {
+        "title": "Eneba",
+        "url": "https://www.eneba.com",
+        "category": "Games",
+        "description": "Cheap game keys, gift cards and top-ups."
+    },
+    {
+        "title": "Treabar Top-Up",
+        "url": "https://treabar.com",
+        "category": "Genshin Impact",
+        "description": "Top-up store for Genshin Impact and other games."
+    },
+    {
+        "title": "9Minecraft",
+        "url": "https://www.9minecraft.net",
+        "category": "Game Mods & Servers",
+        "description": "Minecraft mods, maps, resource packs and shaders."
+    },
+    {
+        "title": "Apex Minecraft Hosting",
+        "url": "https://apexminecrafthosting.com",
+        "category": "Game Mods & Servers",
+        "description": "Paid Minecraft server hosting."
+    },
+    {
+        "title": "PvZ2 Save Editor",
+        "url": "https://en.pvsz2.ru/editor",
+        "category": "Game Mods & Servers",
+        "description": "Save editor for Plants vs Zombies 2. Change coins, gems and plants."
+    },
+    {
+        "title": "AnyPS5 Converter",
+        "url": "https://boykopovar.github.io/AnyPS5",
+        "category": "Github Repos",
+        "description": "AnyPS5 converter web page."
+    },
+    {
+        "title": "Humanize AI",
+        "url": "https://www.humanizeai.pro",
+        "category": "AI Humanizers",
+        "description": "Rewrites AI text so it sounds more human."
+    },
+    {
+        "title": "ShadowGPT",
+        "url": "https://humanizeai.now",
+        "category": "AI Humanizers",
+        "description": "ShadowGPT: humanizer plus AI detector check."
+    },
+    {
+        "title": "FilterNote",
+        "url": "https://filternote.com",
+        "category": "AI Humanizers",
+        "description": "Free AI humanizer and detector."
+    },
+    {
+        "title": "Undetectable AI",
+        "url": "https://undetectable.ai",
+        "category": "AI Humanizers",
+        "description": "AI detector and humanizer: check and rewrite text."
+    },
+    {
+        "title": "GPT Watermark Remover",
+        "url": "https://www.gptwatermark.com",
+        "category": "AI Humanizers",
+        "description": "Check and remove hidden characters that some AI tools add to text."
+    },
+    {
+        "title": "Fsave Private Video",
+        "url": "https://fsave.io/download-private-video",
+        "category": "Downloaders",
+        "description": "Download Facebook videos you can see but that are private, using the page source."
+    },
+    {
+        "title": "Telegram Story Downloader",
+        "url": "https://tgstory.net/download-telegram-story",
+        "category": "Downloaders",
+        "description": "Download Telegram stories."
+    },
+    {
+        "title": "CrackWatch (crackrelease)",
+        "url": "https://crackrelease.com",
+        "category": "PC games",
+        "description": "CrackWatch: shows which PC games are cracked and when."
+    },
+    {
+        "title": "Is It Cracked",
+        "url": "https://isitcracked.com",
+        "category": "PC games",
+        "description": "Community site showing the crack status of PC games."
+    },
+        {
+        "title": "Anna's Archive Mirrors",
+        "url": "https://annas-archive.info",
+        "category": "Books and papers"
+    },
+    {
+        "title": "Anna's Archive Downloader",
+        "url": "https://annas-archive.xyz/en",
+        "category": "Books and papers"
+    },
+    {
+        "title": "Z-Library",
+        "url": "https://z-lib.sk",
+        "category": "Books and papers"
+    },
+    {
+        "title": "LibGen",
+        "url": "https://riverlanes.site/libgen",
+        "category": "Books and papers"
+    }
+]

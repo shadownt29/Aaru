@@ -1,0 +1,20 @@
+[
+    {
+        "name": "Example Study Group",
+        "topic": "Study",
+        "link": "",
+        "description": "Put the group description here. Paste the t.me link above."
+    },
+    {
+        "name": "Example Coding Channel",
+        "topic": "Coding",
+        "link": "",
+        "description": "Put the group description here. Paste the t.me link above."
+    },
+    {
+        "name": "Example Game Group",
+        "topic": "Games",
+        "link": "",
+        "description": "Put the group description here. Paste the t.me link above."
+    }
+]

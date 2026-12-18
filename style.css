@@ -11,28 +11,31 @@
     --accent-text: #ffffff;
     --accent-soft: #e2ece6;
     --danger: #a8322a;
+    --shadow: 0 1px 2px rgb(40 35 20 / 0.06), 0 4px 16px rgb(40 35 20 / 0.05);
     --serif: "Newsreader", "Iowan Old Style", Georgia, serif;
     --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --mono: ui-monospace, "Cascadia Code", Consolas, monospace;
     --header: 64px;
+    --page: 1360px;
     color-scheme: light;
 }
 
-/* Dark mode: same names, darker colors */
-@media (prefers-color-scheme: dark) {
-    :root {
-        --bg: #121513;
-        --surface: #191d1a;
-        --hover: #222723;
-        --text: #e7eae5;
-        --muted: #9ca59d;
-        --line: #2b312d;
-        --accent: #7cc2ab;
-        --accent-text: #0f1b16;
-        --accent-soft: #1f2f29;
-        --danger: #ee8a80;
-        color-scheme: dark;
-    }
+/* Dark mode: same names, darker colors (set by the theme button) */
+[data-theme="dark"] {
+    --bg: #121513;
+    --surface: #1a1e1b;
+    --hover: #232824;
+    --text: #e7eae5;
+    --muted: #9ca59d;
+    --line: #2c322e;
+    --accent: #7cc2ab;
+    --accent-text: #0f1b16;
+    --accent-soft: #1f2f29;
+    --danger: #ee8a80;
+    --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 4px 16px rgb(0 0 0 / 0.25);
+    color-scheme: dark;
 }
+
 
 /* ===== Base ===== */
 
@@ -52,6 +55,7 @@ body {
     font-size: 15px;
     line-height: 1.5;
     -webkit-font-smoothing: antialiased;
+    transition: background-color 0.2s, color 0.2s;
 }
 
 ::selection {
@@ -76,6 +80,19 @@ button {
     cursor: pointer;
 }
 
+svg {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+code {
+    font-family: var(--mono);
+    font-size: 0.92em;
+}
+
 :focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: 2px;
@@ -88,6 +105,7 @@ button {
     color: var(--muted);
 }
 
+
 /* ===== Header ===== */
 
 .top {
@@ -96,16 +114,16 @@ button {
     z-index: 2;
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 20px;
     height: var(--header);
-    padding: 0 max(24px, calc((100% - 1360px) / 2 + 24px));
-    background: color-mix(in srgb, var(--bg) 92%, transparent);
-    backdrop-filter: blur(8px);
+    /* lines up with the page content on wide screens */
+    padding: 0 max(24px, calc((100% - var(--page)) / 2 + 24px));
+    background: color-mix(in srgb, var(--bg) 90%, transparent);
+    backdrop-filter: blur(10px);
     border-bottom: 1px solid var(--line);
 }
 
 .brand {
-    width: 216px;
     font-family: var(--serif);
     font-size: 1.6rem;
     font-weight: 600;
@@ -114,12 +132,40 @@ button {
     text-decoration: none;
 }
 
+/* Links / Wi-Fi / Telegram switch */
+.tabs {
+    display: flex;
+    gap: 2px;
+    padding: 3px;
+    background: var(--hover);
+    border-radius: 9px;
+}
+
+.tabs a {
+    padding: 5px 12px;
+    border-radius: 7px;
+    font-weight: 550;
+    font-size: 0.92rem;
+    color: var(--muted);
+    text-decoration: none;
+}
+
+.tabs a:hover {
+    color: var(--text);
+}
+
+.tabs a[aria-current] {
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: var(--shadow);
+}
+
 .search {
     position: relative;
     display: flex;
     align-items: center;
     flex: 1;
-    max-width: 560px;
+    max-width: 520px;
 }
 
 .search svg {
@@ -127,10 +173,7 @@ button {
     left: 12px;
     width: 18px;
     height: 18px;
-    fill: none;
-    stroke: var(--muted);
-    stroke-width: 2;
-    stroke-linecap: round;
+    color: var(--muted);
     pointer-events: none;
 }
 
@@ -140,7 +183,7 @@ button {
     padding: 0 40px 0 38px;
     background: var(--surface);
     border: 1px solid var(--line);
-    border-radius: 8px;
+    border-radius: 9px;
 }
 
 .search input::placeholder {
@@ -170,13 +213,29 @@ button {
     display: none;
 }
 
+.actions {
+    display: flex;
+    gap: 8px;
+    margin-left: auto;
+}
+
+/* "Add link" and "Export" only make sense on the Links tab */
+body:not([data-tab="links"]) .links-only {
+    display: none;
+}
+
 .primary,
-.quiet {
+.quiet,
+.icon-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     height: 40px;
     padding: 0 16px;
-    border-radius: 8px;
+    border-radius: 9px;
     font-weight: 600;
     white-space: nowrap;
+    text-decoration: none;
 }
 
 .primary {
@@ -189,29 +248,44 @@ button {
     filter: brightness(1.08);
 }
 
-.quiet {
+.quiet,
+.icon-button {
     background: transparent;
     border: 1px solid var(--line);
     color: var(--muted);
 }
 
-.quiet:hover {
+.quiet:hover,
+.icon-button:hover {
     color: var(--text);
     border-color: var(--muted);
 }
 
-#add-toggle {
-    margin-left: auto;
+.icon-button {
+    width: 40px;
+    padding: 0;
 }
+
+.icon-button svg {
+    width: 18px;
+    height: 18px;
+}
+
+/* Show the moon in light mode, the sun in dark mode */
+[data-theme="dark"] .moon,
+[data-theme="light"] .sun {
+    display: none;
+}
+
 
 /* ===== Add link form ===== */
 
 .add {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: flex-end;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     gap: 12px;
-    padding: 16px max(24px, calc((100% - 1360px) / 2 + 24px));
+    align-items: end;
+    padding: 16px max(24px, calc((100% - var(--page)) / 2 + 24px));
     background: var(--surface);
     border-bottom: 1px solid var(--line);
 }
@@ -223,10 +297,13 @@ button {
 .add label {
     display: grid;
     gap: 4px;
-    flex: 1 1 180px;
     font-size: 0.85rem;
     font-weight: 600;
     color: var(--muted);
+}
+
+.add .wide {
+    grid-column: 1 / 3;
 }
 
 .add input {
@@ -234,19 +311,24 @@ button {
     padding: 0 12px;
     background: var(--bg);
     border: 1px solid var(--line);
-    border-radius: 8px;
+    border-radius: 9px;
     font-weight: 400;
     color: var(--text);
 }
+
 
 /* ===== Page layout: sidebar + main ===== */
 
 .layout {
     display: flex;
     gap: 40px;
-    max-width: 1360px;
+    max-width: var(--page);
     margin: 0 auto;
     padding: 0 24px;
+}
+
+.layout[hidden] {
+    display: none;
 }
 
 .side {
@@ -262,9 +344,9 @@ button {
 
 .side h2 {
     margin: 20px 10px 4px;
-    font-size: 0.75rem;
-    font-weight: 600;
-    letter-spacing: 0.06em;
+    font-size: 0.72rem;
+    font-weight: 650;
+    letter-spacing: 0.07em;
     text-transform: uppercase;
     color: var(--muted);
 }
@@ -277,7 +359,7 @@ button {
     padding: 5px 10px;
     background: none;
     border: 0;
-    border-radius: 6px;
+    border-radius: 7px;
     text-align: left;
 }
 
@@ -326,9 +408,11 @@ button {
     font-variant-numeric: tabular-nums;
 }
 
-.empty {
+.empty,
+.hint {
     color: var(--muted);
 }
+
 
 /* ===== Link sections ===== */
 
@@ -362,30 +446,39 @@ section h2 button:hover {
 
 .links {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
     gap: 2px 12px;
     margin: 0;
     padding: 0;
     list-style: none;
 }
 
-.links li {
-    display: flex;
+/* One link: [icon + name] [arrow] [delete], description below */
+.row {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
     align-items: center;
-    border-radius: 8px;
+    border-radius: 9px;
+    transition: background-color 0.15s;
 }
 
-.links li:hover {
+.row:hover {
     background: var(--hover);
+}
+
+/* An open row takes the full width so the text is easy to read */
+.row.open {
+    grid-column: 1 / -1;
+    background: var(--surface);
+    box-shadow: var(--shadow);
 }
 
 .link {
     display: flex;
-    flex: 1;
     align-items: center;
     gap: 12px;
     min-width: 0;
-    padding: 8px 10px;
+    padding: 8px 4px 8px 10px;
     color: inherit;
     text-decoration: none;
 }
@@ -397,16 +490,36 @@ section h2 button:hover {
     flex: 0 0 32px;
     height: 32px;
     background: var(--accent-soft);
-    border-radius: 7px;
+    border-radius: 8px;
     color: var(--accent);
     font-family: var(--serif);
     font-weight: 600;
-    overflow: hidden;
+}
+
+/* Icon sits on top of the letter, see-through until it loads.
+   (display: none would stop lazy images from ever loading) */
+.icon {
+    position: relative;
 }
 
 .icon img {
+    position: absolute;
     width: 20px;
     height: 20px;
+    opacity: 0;
+}
+
+.icon.has-img {
+    background: var(--surface);
+    box-shadow: inset 0 0 0 1px var(--line);
+}
+
+.icon.has-img img {
+    opacity: 1;
+}
+
+.icon.has-img .letter {
+    visibility: hidden;
 }
 
 .link-text {
@@ -434,6 +547,42 @@ section h2 button:hover {
     color: var(--accent);
 }
 
+.more {
+    display: grid;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    margin-right: 6px;
+    padding: 0;
+    background: none;
+    border: 0;
+    border-radius: 7px;
+    color: var(--muted);
+}
+
+.more:hover {
+    background: var(--line);
+    color: var(--text);
+}
+
+.more svg {
+    width: 16px;
+    height: 16px;
+    transition: transform 0.2s;
+}
+
+.more[aria-expanded="true"] svg {
+    transform: rotate(180deg);
+}
+
+.desc {
+    grid-column: 1 / -1;
+    max-width: 70ch;
+    padding: 0 16px 14px 54px;
+    color: var(--muted);
+    line-height: 1.6;
+}
+
 .delete {
     margin-right: 8px;
     padding: 2px 8px;
@@ -449,27 +598,152 @@ section h2 button:hover {
     border-color: var(--danger);
 }
 
-/* ===== Phones: hide sidebar, show dropdown ===== */
+
+/* ===== Wi-Fi and Telegram pages ===== */
+
+.page {
+    max-width: var(--page);
+    margin: 0 auto;
+    padding: 28px 24px 80px;
+}
+
+.page .hint {
+    margin: -12px 0 24px;
+    font-size: 0.9rem;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 20px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.card-title {
+    font-family: var(--serif);
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.card-sub,
+.card-note {
+    color: var(--muted);
+}
+
+.card-date {
+    margin-top: auto;
+    padding-top: 6px;
+    font-size: 0.8rem;
+    color: var(--muted);
+}
+
+.tag {
+    align-self: flex-start;
+    padding: 1px 8px;
+    background: var(--accent-soft);
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--accent);
+}
+
+.wifi-info {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 6px 16px;
+    align-items: center;
+    margin: 8px 0;
+    padding: 12px;
+    background: var(--bg);
+    border-radius: 9px;
+}
+
+.wifi-info dt {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--muted);
+}
+
+.wifi-info dd {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin: 0;
+    font-weight: 550;
+    overflow-wrap: anywhere;
+}
+
+.copy {
+    padding: 2px 10px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--accent);
+}
+
+.copy:hover {
+    border-color: var(--accent);
+}
+
+.join {
+    align-self: flex-start;
+    margin-top: 10px;
+    height: 36px;
+}
+
+
+/* ===== Tablets: hide Export to save space ===== */
+
+@media (max-width: 1000px) {
+    .top {
+        gap: 12px;
+    }
+
+    .quiet.links-only {
+        display: none;
+    }
+}
+
+
+/* ===== Phones: two-row header, dropdown instead of sidebar ===== */
 
 @media (max-width: 760px) {
     .top {
         flex-wrap: wrap;
         height: auto;
-        padding: 12px 16px;
+        padding: 10px 16px 12px;
         gap: 10px;
     }
 
     .brand {
-        width: auto;
         margin-right: auto;
     }
 
-    #add-toggle {
-        margin-left: 0;
+    .tabs {
+        order: 3;
+        flex-basis: 100%;
+    }
+
+    .tabs a {
+        flex: 1;
+        text-align: center;
     }
 
     .search {
-        order: 3;
+        order: 4;
         flex-basis: 100%;
         max-width: none;
     }
@@ -479,18 +753,26 @@ section h2 button:hover {
     }
 
     .add {
+        grid-template-columns: 1fr;
         padding: 16px;
     }
 
-    .layout {
-        padding: 0 16px;
+    .add .wide {
+        grid-column: auto;
+    }
+
+    .layout,
+    .page {
+        padding-left: 16px;
+        padding-right: 16px;
     }
 
     .side {
         display: none;
     }
 
-    .main {
+    .main,
+    .page {
         padding-top: 16px;
     }
 
@@ -502,7 +784,7 @@ section h2 button:hover {
         padding: 0 12px;
         background: var(--surface);
         border: 1px solid var(--line);
-        border-radius: 8px;
+        border-radius: 9px;
     }
 
     .heading h1 {
@@ -511,5 +793,9 @@ section h2 button:hover {
 
     .links {
         grid-template-columns: 1fr;
+    }
+
+    .desc {
+        padding-left: 16px;
     }
 }
