@@ -1,14 +1,24 @@
 # Check every link in data/links.json and list the broken ones.
-# Run it from the Aaru folder:   python check_links.py
+# Run it:   python check_links.py
 # Needs only Python, no extra installs.
 
 import json
+import os
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
+from urllib.parse import urlparse
+
+# Find data/links.json next to this script, from any folder
+LINKS_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "links.json")
 
 # Some sites block scripts. Pretend to be a normal browser.
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/130 Safari/537.36"}
+
+
+def site(url):
+    """'https://www.github.com/x' -> 'github.com'"""
+    return urlparse(url).hostname.removeprefix("www.")
 
 
 def check(link):
@@ -17,12 +27,13 @@ def check(link):
         request = urllib.request.Request(link["url"], headers=HEADERS)
         with urllib.request.urlopen(request, timeout=15) as response:
             final = response.geturl()
-            if final.rstrip("/") != link["url"].rstrip("/"):
+            # Only report moves to a different site (not "/en" or "www.")
+            if site(final) != site(link["url"]):
                 return link, "moved to " + final
             return link, "ok"
     except urllib.error.HTTPError as error:
-        # 403 / 429 / 503 often mean "blocks bots", not "dead"
-        if error.code in (403, 429, 503):
+        # These often mean "blocks bots", not "dead"
+        if error.code in (401, 402, 403, 429, 503):
             return link, f"maybe ok (blocks scripts, {error.code})"
         return link, f"BROKEN ({error.code})"
     except Exception as error:
@@ -30,7 +41,7 @@ def check(link):
 
 
 def main():
-    with open("data/links.json", encoding="utf-8") as file:
+    with open(LINKS_FILE, encoding="utf-8") as file:
         links = json.load(file)
 
     print(f"Checking {len(links)} links, please wait...\n")

@@ -31,7 +31,7 @@
     },
     {
         "title": "NotebookLM",
-        "url": "https://notebooklm.google.com",
+        "url": "https://notebook.google.com",
         "category": "AI Tools",
         "description": "Google's study notebook. Upload PDFs, slides or links, then ask questions, make summaries, quizzes and even a podcast-style audio overview."
     },
@@ -114,10 +114,10 @@
         "description": "AI app builder. Describe a website or app in plain words and it writes the code, then you can edit and publish it."
     },
     {
-        "title": "Galaxy.ai Tools",
-        "url": "https://galaxy.ai/tools",
+        "title": "Magica Tools",
+        "url": "https://magica.com/tools",
         "category": "AI Tools",
-        "description": "Big collection of small free AI tools in one place: writing, image, video, PDF and more."
+        "description": "Big collection of small AI tools in one place: writing, image, video, PDF and more. (Was Galaxy.ai, renamed Magica.)"
     },
     {
         "title": "Agent Skills Directory",
@@ -534,12 +534,6 @@
         "description": "Khmer design resources: vectors, logos, fonts and templates for Cambodian designers."
     },
     {
-        "title": "KH Khmer Cartoon",
-        "url": "https://www.youtube.com/@KHKhmerCartoon",
-        "category": "Khmer",
-        "description": "YouTube channel with cartoons dubbed in Khmer."
-    },
-    {
         "title": "Goodreads",
         "url": "https://www.goodreads.com",
         "category": "Reading",
@@ -642,8 +636,8 @@
         "description": "Play chess online, solve puzzles and take lessons."
     },
     {
-        "title": "Paper.io",
-        "url": "https://paper-io.com",
+        "title": "Paper.io 2",
+        "url": "https://voodoo.io/paper2",
         "category": "Games",
         "description": "Simple browser game: capture land with your trail and avoid other players."
     },
@@ -810,10 +804,10 @@
         "description": "Simple lyrics site, fast and clean."
     },
     {
-        "title": "Lyrical Nonsense",
-        "url": "https://www.lyrical-nonsense.com",
+        "title": "Utatime",
+        "url": "https://www.utatime.com",
         "category": "Music & Audio",
-        "description": "Japanese song lyrics with romaji and English translations. Good for anime songs."
+        "description": "Japanese song lyrics with romaji and English translations. Good for anime songs. (Was Lyrical Nonsense.)"
     },
     {
         "title": "Moises",
@@ -972,12 +966,6 @@
         "description": "Moon phase today and on any date, with a calendar."
     },
     {
-        "title": "Turbolearn",
-        "url": "https://www.turbolearn.ai",
-        "category": "Study Tools",
-        "description": "AI study helper: turns lectures, videos and PDFs into notes, flashcards and quizzes."
-    },
-    {
         "title": "Turbo AI",
         "url": "https://www.turbo.ai",
         "category": "Study Tools",
@@ -1056,12 +1044,6 @@
         "description": "Download YouTube videos and audio as MP4 or MP3."
     },
     {
-        "title": "Y2mate",
-        "url": "https://y2mate.tools",
-        "category": "Downloaders",
-        "description": "YouTube to MP3 and MP4 converter. Full of ads, use an ad blocker."
-    },
-    {
         "title": "SaveFrom",
         "url": "https://savefrom.net",
         "category": "Downloaders",
@@ -1087,7 +1069,7 @@
     },
     {
         "title": "Snapinsta",
-        "url": "https://snapinsta.app",
+        "url": "https://snapinsta.to",
         "category": "Downloaders",
         "description": "Download Instagram photos, videos, reels and stories."
     },
@@ -1230,12 +1212,6 @@
         "description": "Movie streaming site."
     },
     {
-        "title": "CineHD (CC)",
-        "url": "https://cinehd.cc",
-        "category": "Movies, TV and anime",
-        "description": "Mirror of CineHD."
-    },
-    {
         "title": "CineHD (XYZ)",
         "url": "https://cinehd.xyz",
         "category": "Movies, TV and anime",
@@ -1288,12 +1264,6 @@
         "url": "https://kolabkhmer.com",
         "category": "Khmer streaming",
         "description": "Khmer-dubbed movies and dramas."
-    },
-    {
-        "title": "KhmerMov",
-        "url": "https://khmermov.com",
-        "category": "Khmer streaming",
-        "description": "Khmer-dubbed movies and series."
     },
     {
         "title": "KhFullHD",
@@ -1428,10 +1398,10 @@
         "description": "Make videos with AI presenters (avatars) from text or slides."
     },
     {
-        "title": "Viewmax",
-        "url": "https://www.viewmax.io",
+        "title": "EveryGen",
+        "url": "https://everygen.ai",
         "category": "AI Tools",
-        "description": "AI video tools for short viral videos: clips, avatars and voice."
+        "description": "AI video tools for short viral videos: clips, avatars and voice. (Was Viewmax.)"
     },
     {
         "title": "Kiri TTS",
@@ -1452,8 +1422,8 @@
         "description": "Musicfy: AI music and voice tool. Make AI covers, change voices and split stems."
     },
     {
-        "title": "Genny by LOVO",
-        "url": "https://genny.lovo.ai",
+        "title": "LOVO Genny",
+        "url": "https://lovo.ai",
         "category": "AI Tools",
         "description": "LOVO Genny: AI voiceover and text to speech, with video editor."
     },
@@ -1462,12 +1432,6 @@
         "url": "https://quickqr.art",
         "category": "AI Tools",
         "description": "Make artistic QR codes with AI that still scan."
-    },
-    {
-        "title": "ImgCreator.AI",
-        "url": "https://imgcreator.ai",
-        "category": "AI Tools",
-        "description": "AI image generator and editor: text to image, anime and product shots."
     },
     {
         "title": "PicoClaw",
@@ -1741,7 +1705,7 @@
     },
     {
         "title": "ShadowGPT",
-        "url": "https://humanizeai.now",
+        "url": "https://shadowgpt.ai",
         "category": "AI Humanizers",
         "description": "ShadowGPT: humanizer plus AI detector check."
     },
